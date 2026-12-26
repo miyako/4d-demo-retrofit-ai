@@ -1,0 +1,8 @@
+PASS after reopening: project and phases
+PASS after reopening: order
+PASS after reopening: documents [5]
+PASS after reopening: added building
+PASS after reopening: demonstration data not repeated [15]
+PASS after reopening: theme and saved search [Terracotta]
+PASS after reopening: cached register [21]
+TOTAL 7 failed 0

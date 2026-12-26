@@ -1,0 +1,5 @@
+Schema: 17 forms checked, 0 errors
+
+Form audit:
+FINDING: Sheet: form has no associated menu bar ("menuBar"; project defines: Menu Bar #1) -- the bar is then only what SET MENU BAR installed in the start process (menus.md)
+2 form(s) audited, 1 finding(s)

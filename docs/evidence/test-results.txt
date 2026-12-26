@@ -1,0 +1,159 @@
+PASS start / fresh data file is seeded
+PASS energy / wall loss 100 W/K × 45
+PASS energy / air loss 42.5 W/K × 45
+PASS energy / heating after boiler losses
+PASS energy / delivered energy
+PASS energy / primary energy per m²
+PASS energy / carbon
+PASS energy / cost
+PASS energy / band C
+PASS energy / limits belong to the worse band
+PASS energy / carbon can decide the band
+PASS energy / half the wall insulated
+PASS energy / a measure never makes an element worse
+PASS energy / step savings add up to the total
+PASS energy / solar covers at most 40 % of electricity
+PASS energy / the state passed in is not changed
+PASS energy / twelve average months make one year
+PASS energy / a month without heating keeps the base load
+PASS finance / net present value
+PASS finance / payback
+PASS finance / payback inside a year
+PASS finance / rate of return
+PASS finance / value is zero at the rate of return
+PASS finance / savings below upkeep never pay back
+PASS seed / fourteen buildings, six clients, nine firms
+PASS seed / every main table has records
+PASS seed / quotation totals equal their lines
+PASS seed / phase budgets add up to the works
+PASS seed / no phase is ordered beyond its budget
+PASS seed / stock equals the sum of its movements
+PASS seed / no contractor is over capacity
+PASS seed / one current assessment per building
+PASS seed / nine exceptions of nine kinds
+PASS seed / a second start adds nothing
+PASS surveys / one open survey per building
+PASS surveys / an open survey cannot be assessed
+PASS surveys / impossible efficiency
+PASS surveys / impossible U-value
+PASS surveys / a refused survey stays open
+PASS surveys / complete survey
+PASS surveys / a completed survey is frozen
+PASS surveys / issue assessment
+PASS surveys / the same facts give the same assessment
+PASS surveys / new climate data supersedes the old assessment
+PASS surveys / saved result equals a new calculation
+PASS scenarios / needs an assessment
+PASS scenarios / create
+PASS scenarios / name is unique
+PASS scenarios / rival measures replace each other
+PASS scenarios / switching a measure there and back changes nothing
+PASS scenarios / the heat pump grows when insulation is removed
+PASS scenarios / quantity above zero
+PASS scenarios / grant limit
+PASS scenarios / investment is works, contingency and fee
+PASS scenarios / grant
+PASS scenarios / a duplicate gives the same result
+PASS quotations / total equals the scenario investment
+PASS quotations / VAT 5.5 %
+PASS quotations / one draft per scenario
+PASS quotations / a draft cannot be accepted
+PASS quotations / issue
+PASS quotations / no second issue
+PASS quotations / a quoted scenario is frozen
+PASS quotations / an expired offer cannot be accepted
+PASS quotations / accept
+PASS quotations / accepting twice creates one project
+PASS quotations / the rival offer is closed
+PASS quotations / five phases in sequence
+PASS projects / a phase needs an order
+PASS projects / phases start in sequence
+PASS projects / a planned phase cannot be completed
+PASS projects / a completed project cannot be cancelled
+PASS registry / client needs a contact
+PASS registry / incomplete e-mail
+PASS registry / new client
+PASS registry / no second client of that name
+PASS registry / a firm with orders keeps its trade
+PASS registry / contractor is updated
+PASS registry / new contractor
+PASS contractors / wrong trade
+PASS contractors / no free crew
+PASS contractors / beyond the budget
+PASS contractors / insurance ends too early
+PASS contractors / insurance to the last day is enough
+PASS contractors / no duplicate order
+PASS stock / nothing cannot be received
+PASS stock / a shortage exists
+PASS stock / delivery raises stock
+PASS stock / delivery covers the shortage
+PASS stock / available is stock less reserved
+PASS stock / start phase 1
+PASS stock / complete phase 1
+PASS stock / start phase 2
+PASS stock / reserved material is issued
+PASS stock / a phase starts once
+PASS invoices / record
+PASS invoices / the same reference is refused
+PASS invoices / approve
+PASS invoices / invoices cannot exceed the order
+PASS invoices / no second approval
+PASS invoices / an invoiced order cannot be cancelled
+PASS changes / an open change lowers the forecast margin
+PASS changes / but not the contract
+PASS changes / approval limit
+PASS changes / the director approves
+PASS changes / contract rises by the price
+PASS changes / margin rises by price less cost
+PASS changes / later phases move by ten days
+PASS changes / the programme stays in sequence
+PASS changes / a decision is final
+PASS changes / an empty change
+PASS changes / position balances
+PASS performance / Chambéry is under-performing
+PASS performance / gap follows from the totals
+PASS performance / series adds up
+PASS performance / Grenoble is confirmed
+PASS performance / an identical month cannot be stored twice
+PASS api / address answer
+PASS api / address query is encoded
+PASS api / two months
+PASS api / degree days of December
+PASS api / degree days of January
+PASS api / yearly value
+PASS api / seven bands in order
+PASS api / damaged answers are refused
+PASS api / storing twice keeps one set
+PASS api / share of better neighbours
+PASS api / a fresh cache needs no request
+PASS api / an unreachable service gives a message
+PASS search / finds a building and its records
+PASS search / combines type, status, dates and amounts
+PASS search / and the result is not empty
+PASS search / CSV has a header and one line per row
+PASS documents / dossier is written as PDF
+PASS documents / dossier has several pages
+PASS documents / unchanged content gives the same document
+PASS documents / changed content gives version 2
+PASS documents / the first version keeps its content
+PASS documents / proposal shows the quoted total
+PASS documents / order document
+PASS documents / change order document
+PASS documents / verification report
+PASS documents / only finished projects are verified
+PASS documents / drafts are not printed
+PASS documents / table heads repeat on every page
+PASS documents / no line is lost between pages
+PASS preferences / kept in a file
+PASS preferences / history is limited and without doubles
+PASS preferences / business data is untouched
+PASS preferences / a damaged file falls back to defaults
+PASS preferences / documents use fixed ink
+PASS rollback / a failure half-way is reported
+PASS rollback / and leaves nothing behind
+PASS tour / eight steps with text
+PASS tour / every step has its building
+PASS tour / building needs an address
+PASS reset / reset restores the demonstration data
+PASS reset / two resets give identical figures
+TOTAL 158 failed 0

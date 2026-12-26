@@ -1,0 +1,160 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailPrinter",
+	"width": 523,
+	"height": 118,
+	"markerHeader": 0,
+	"markerBody": 118,
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"band": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 523,
+					"height": 64,
+					"fill": "#1E2F47",
+					"stroke": "transparent"
+				},
+				"edge": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 64,
+					"width": 523,
+					"height": 3,
+					"fill": "#B5532F",
+					"stroke": "transparent"
+				},
+				"brand": {
+					"type": "text",
+					"left": 14,
+					"top": 10,
+					"width": 240,
+					"height": 24,
+					"fontFamily": "Avenir Next",
+					"fontSize": 17,
+					"stroke": "#FFFFFF",
+					"textAlign": "left",
+					"text": "Retrofit",
+					"fontWeight": "bold"
+				},
+				"tag": {
+					"type": "text",
+					"left": 14,
+					"top": 36,
+					"width": 300,
+					"height": 14,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#D9DEE6",
+					"textAlign": "left",
+					"text": "Building renovation and energy consultancy"
+				},
+				"number": {
+					"type": "input",
+					"left": 229,
+					"top": 13,
+					"width": 280,
+					"height": 16,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#FFFFFF",
+					"textAlign": "right",
+					"dataSource": "Form.number",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true,
+					"fontWeight": "bold"
+				},
+				"issued": {
+					"type": "input",
+					"left": 309,
+					"top": 31,
+					"width": 200,
+					"height": 14,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#D9DEE6",
+					"textAlign": "right",
+					"dataSource": "Form.issued",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"title": {
+					"type": "input",
+					"left": 0,
+					"top": 74,
+					"width": 360,
+					"height": 24,
+					"fontFamily": "Avenir Next",
+					"fontSize": 17,
+					"stroke": "#1C2737",
+					"textAlign": "left",
+					"dataSource": "Form.title",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true,
+					"fontWeight": "bold"
+				},
+				"subtitle": {
+					"type": "input",
+					"left": 0,
+					"top": 99,
+					"width": 360,
+					"height": 14,
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#66686B",
+					"textAlign": "left",
+					"dataSource": "Form.subtitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"party": {
+					"type": "input",
+					"left": 363,
+					"top": 78,
+					"width": 160,
+					"height": 34,
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#1C2737",
+					"textAlign": "right",
+					"dataSource": "Form.party",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "yes",
+					"hideFocusRing": true,
+					"wordwrap": "normal"
+				}
+			}
+		}
+	]
+}

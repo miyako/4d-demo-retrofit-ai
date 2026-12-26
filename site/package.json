@@ -1,0 +1,16 @@
+{
+  "name": "retrofit-site",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "copy": "node scripts/copy-assets.mjs",
+    "dev": "npm run copy && astro dev",
+    "build": "npm run copy && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.0",
+    "astro": "^7.5.3"
+  }
+}

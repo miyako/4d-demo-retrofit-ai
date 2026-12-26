@@ -1,0 +1,60 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailPrinter",
+	"width": 523,
+	"height": 17,
+	"markerHeader": 0,
+	"markerBody": 17,
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"l": {
+					"type": "input",
+					"left": 0,
+					"top": 2,
+					"width": 150,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#66686B",
+					"textAlign": "left",
+					"dataSource": "Form.label",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"v": {
+					"type": "input",
+					"left": 154,
+					"top": 2,
+					"width": 369,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#1C2737",
+					"textAlign": "left",
+					"dataSource": "Form.value",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailPrinter",
+	"width": 523,
+	"height": 84,
+	"markerHeader": 0,
+	"markerBody": 84,
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"a": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 58,
+					"width": 240,
+					"height": 1,
+					"fill": "#1C2737",
+					"stroke": "transparent"
+				},
+				"b": {
+					"type": "rectangle",
+					"left": 283,
+					"top": 58,
+					"width": 240,
+					"height": 1,
+					"fill": "#1C2737",
+					"stroke": "transparent"
+				},
+				"al": {
+					"type": "input",
+					"left": 0,
+					"top": 62,
+					"width": 240,
+					"height": 14,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#66686B",
+					"textAlign": "left",
+					"dataSource": "Form.left",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"bl": {
+					"type": "input",
+					"left": 283,
+					"top": 62,
+					"width": 240,
+					"height": 14,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#66686B",
+					"textAlign": "left",
+					"dataSource": "Form.right",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				}
+			}
+		}
+	]
+}

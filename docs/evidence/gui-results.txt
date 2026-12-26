@@ -1,0 +1,53 @@
+PASS live ADEME register for 69003 [37,978 energy certificates found around 69003.]
+PASS live ADEME register for 74000 [18,960 energy certificates found around 74000.]
+PASS live ADEME register for 73000 [25,266 energy certificates found around 73000.]
+PASS live Open-Meteo climate for Lyon [Climate updated: 2,134 degree days a year (was 2,380). The next assessment will use it.]
+PASS street picture maps a point to its building [prop-2]
+PASS navigation picture maps a point to its page [nav-1]
+PASS tour step 1 [Selected: Résidence Les Tilleuls: Survey under way since 14 Dec 2026.]
+PASS tour step 2 [Done: ASM-2026-0008 issued: band D, 173 kWh/m².]
+PASS section picture maps a point to the walls [el-wall]
+PASS only wall findings remain [2]
+PASS tour step 3 [Done: SCN-2026-0014 Warm homes created.]
+PASS ticking triple glazing replaces double glazing [Done: Triple-glazed windows replaces Double-glazed windows.]
+PASS and back
+PASS tour step 4 [Done: DOC-2026-0001 issued. Saved as “DOC-2026-0001 Investment proposal.pdf”.]
+PASS tour step 5 [Done: PRJ-2026-0004 created with 5 phases. 3 material line(s) are short.]
+PASS tour step 6 [Order: Refused: Échafaudages Rhodaniens has no free crew: already on Clinique des Volcans from 24 Dec 2026 to 6 Jan 2027. ORD-2026-0011 placed with Alpes Accès for €22,890.]
+PASS tour step 7 [Decision: Refused: Inès Aubry may approve up to €15,000; this change costs €21,500. CHG-2026-0002 approved; the programme moves by 7 days.]
+PASS tour step 8 [Done: DOC-2026-0002 issued. Saved as “DOC-2026-0002 Verification report.pdf”.]
+PASS scenario: project exists with five phases [PRJ-2026-0004]
+PASS scenario: order went to the second firm
+PASS scenario: change approved by the director
+PASS scenario: two documents issued as PDF [2]
+PASS assessment dossier [DOC-2026-0003 issued. Saved as “DOC-2026-0003 Assessment dossier.pdf”.]
+PASS all five document types written [5]
+PASS a delivery covers the glazing shortage [300 m² of Triple glazing unit received. 1 shortage(s) covered.]
+PASS search finds scenarios by measure [18 records, double-click to open]
+PASS search is saved
+PASS results exported [19 rows saved to Search 2026-12-27 010310.csv.]
+PASS dialog “client” explains a wrong entry [Give the client a name.]
+PASS dialog “client” stores its record [Test Owners can now own buildings.]
+PASS dialog “firm” explains a wrong entry [Enter the date the insurance ends.]
+PASS dialog “firm” stores its record [Vitrages du Lac is updated.]
+PASS dialog “building” explains a wrong entry [Give the building a name.]
+PASS live OpenStreetMap address search [4 match(es) from OpenStreetMap.]
+PASS dialog “building” stores its record [Villa Test joined the street. Next: plan a survey.]
+PASS dialog “survey” explains a wrong entry [Enter a visit date.]
+PASS dialog “survey” stores its record [SUR-2026-0010 is planned for 18 Dec 2026.]
+PASS dialog “findings” explains a wrong entry [External walls: enter an area and a U-value between 0 and 7.]
+PASS dialog “findings” stores its record [SUR-2026-0010 is completed.]
+PASS dialog “commit” explains a wrong entry [Only €183,057.00 of the phase budget is free. Raise a change order for more.]
+PASS dialog “commit” stores its record [ORD-2026-0012 placed with Iso-Façades Dauphiné for €90,000.]
+PASS dialog “change” explains a wrong entry [Describe the change.]
+PASS dialog “change” stores its record [CHG-2026-0003 raised; it needs a decision.]
+PASS dialog “invoice” explains a wrong entry [Enter the contractor's invoice reference.]
+PASS dialog “invoice” stores its record [INV-2026-0012 recorded; it now needs approval.]
+PASS dialog “scenario” explains a wrong entry [Give the scenario a name.]
+PASS dialog “scenario” stores its record [SCN-2026-0015 Heat first created.]
+PASS theme Blueprint
+PASS an accepted offer cannot be accepted again [QUO-2026-0002]
+PASS theme Limewash
+PASS theme Kiln
+PASS theme Terracotta
+TOTAL 52 failed 0

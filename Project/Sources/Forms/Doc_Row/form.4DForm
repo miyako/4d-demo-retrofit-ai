@@ -1,0 +1,141 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailPrinter",
+	"width": 523,
+	"height": 17,
+	"markerHeader": 0,
+	"markerBody": 17,
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"line": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 16,
+					"width": 523,
+					"height": 1,
+					"fill": "#D5D0C5",
+					"stroke": "transparent"
+				},
+				"c0": {
+					"type": "input",
+					"left": 4,
+					"top": 2,
+					"width": 154,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#1C2737",
+					"textAlign": "left",
+					"dataSource": "Form.c0",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"c1": {
+					"type": "input",
+					"left": 164,
+					"top": 2,
+					"width": 108,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#1C2737",
+					"textAlign": "left",
+					"dataSource": "Form.c1",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"c2": {
+					"type": "input",
+					"left": 274,
+					"top": 2,
+					"width": 48,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#1C2737",
+					"textAlign": "right",
+					"dataSource": "Form.c2",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"c3": {
+					"type": "input",
+					"left": 328,
+					"top": 2,
+					"width": 52,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#1C2737",
+					"textAlign": "right",
+					"dataSource": "Form.c3",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"c4": {
+					"type": "input",
+					"left": 386,
+					"top": 2,
+					"width": 62,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#1C2737",
+					"textAlign": "right",
+					"dataSource": "Form.c4",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				},
+				"c5": {
+					"type": "input",
+					"left": 454,
+					"top": 2,
+					"width": 65,
+					"height": 13,
+					"fontFamily": "Avenir Next",
+					"fontSize": 8,
+					"stroke": "#1C2737",
+					"textAlign": "right",
+					"dataSource": "Form.c5",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "no",
+					"hideFocusRing": true
+				}
+			}
+		}
+	]
+}

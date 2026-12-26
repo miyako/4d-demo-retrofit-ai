@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { Image } from 'astro:assets';
+import cover from '../assets/cover.jpg';
+import hero from '../assets/hero.jpg';
+import options from '../assets/options.jpg';
+import street from '../../../docs/screenshots/01-street.png';
+import building from '../../../docs/screenshots/02-building-assessed.png';
+import scenarios from '../../../docs/screenshots/03-scenarios.png';
+import costs from '../../../docs/screenshots/07-cost-control.png';
+import performance from '../../../docs/screenshots/08-performance.png';
+import works from '../../../docs/screenshots/06-order-refused-then-placed.png';
+---
+<Base title="Retrofit brochure" description="Brochure of the Retrofit demonstration application.">
+	<article class="page cover">
+		<Image src={cover} width={1700} loading="eager" alt="Five paper houses from red to green under a night sky" />
+		<div><h1>Retrofit</h1><p>From the first survey to the energy bill afterwards. A desktop application for renovation consultancies.</p></div>
+	</article>
+	<article class="page">
+		<h2>Every building at a glance</h2>
+		<p class="intro">A renovation consultancy juggles surveys, offers, sites and promises. Retrofit draws the whole portfolio as a street and puts what needs a decision right below it.</p>
+		<Image src={street} width={1500} loading="eager" alt="Start page" />
+		<div class="two"><div><h3>Read it like a drawing</h3><p>Height follows the storeys, colour the energy band. Scaffolding marks a live site, a dashed outline a building not yet assessed.</p></div><div><h3>Work from exceptions</h3><p>Late phases, missing material, expiring offers, insurance gaps and buildings that miss their target. Double-click to go where it is solved.</p></div></div>
+		<Image class="strip" src={hero} width={1500} loading="eager" alt="Paper model of an apartment block, half renovated" />
+	</article>
+	<article class="page tight">
+		<h2>Find the heat, choose the cure</h2>
+		<Image src={building} width={1500} loading="eager" alt="Building page" />
+		<p class="cap">Résidence Les Tilleuls loses most heat through its walls and air leaks.</p>
+		<Image src={scenarios} width={1500} loading="eager" alt="Scenario page" />
+		<div class="two"><div><h3>89 % less energy</h3><p>In the demonstration, seven measures take the building from band D to band A. Every saving allows for the measures before it.</p></div><div><h3>A proposal in one step</h3><p>The chosen scenario becomes a priced offer with before and after, options, return on investment and a place to sign.</p></div></div>
+	</article>
+	<article class="page">
+		<h2>Deliver it, then prove it</h2>
+		<div class="half"><Image src={works} width={900} loading="eager" alt="Works page" /><Image src={costs} width={900} loading="eager" alt="Cost page" /></div>
+		<div class="two"><div><h3>Orders that hold</h3><p>Crew, insurance and budget are checked before an order is placed. Change orders move budget, contract and programme together.</p></div><div><h3>Margin in view</h3><p>One waterfall from quotation to forecast margin, with undecided changes included.</p></div></div>
+		<Image src={performance} width={1500} loading="eager" alt="Performance page" />
+		<p class="cap">Meters against the projection, corrected for the weather. A gap above 10 % returns to the start page.</p>
+		<div class="end"><Image src={options} width={500} loading="eager" alt="Three paper houses" /><div><h3>Try it</h3><p>For 4D 21.3 on macOS, with source code, demonstration data and a guided tour.</p><p><a href="https://miyako.github.io/4d-demo-retrofit-ai/">miyako.github.io/4d-demo-retrofit-ai</a></p><small>Fictional demonstration data. The band is an estimate, not a regulated certificate. Weather data by Open-Meteo (CC BY 4.0), © OpenStreetMap contributors, ADEME (Licence Ouverte 2.0). Paper-model pictures generated with AI.</small></div></div>
+	</article>
+</Base>
+<style>
+	@page { size: A4; margin: 0; }
+	:global(body) { background: #cfc8bb; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+	.page { width: 210mm; height: 297mm; margin: 0 auto 8mm; padding: 15mm 16mm; background: var(--paper); overflow: hidden; position: relative; break-after: page; font-size: 10.5pt; line-height: 1.5; display: flex; flex-direction: column; gap: 5mm; }
+	.page:last-child { break-after: auto; }
+	@media print { .page { margin: 0; } }
+	.page > :global(img), .half :global(img) { width: 100%; border: 1px solid var(--line); border-radius: 2mm; }
+	.tight { padding-top: 11mm; gap: 3.5mm; } .page.tight > :global(img) { width: 166mm; } .tight .cap { margin-top: -1.5mm; }
+	.cover { padding: 0; color: #fff; background: var(--navy); } .cover :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0; }
+	.cover div { position: relative; padding: 24mm 20mm; } h1 { font-size: 54pt; } .cover p { font-size: 16pt; line-height: 1.4; margin-top: 5mm; max-width: 125mm; }
+	h2 { font-size: 26pt; } h3 { font-size: 13pt; margin-bottom: 1.5mm; } .intro { font-size: 12.5pt; max-width: 160mm; }
+	.two, .half { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; } .half { gap: 4mm; } .cap { color: var(--soft); font-size: 9.5pt; margin-top: -2.5mm; }
+	.page > :global(img.strip) { margin-top: auto; height: 78mm; object-fit: cover; object-position: 50% 62%; }
+	.end { display: grid; grid-template-columns: 58mm 1fr; gap: 8mm; align-items: center; margin-top: auto; } .end :global(img) { mix-blend-mode: multiply; } small { display: block; margin-top: 2mm; font-size: 7.5pt; line-height: 1.4; color: var(--soft); }
+</style>

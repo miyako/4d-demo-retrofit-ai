@@ -1,0 +1,845 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"width": 620,
+	"height": 560,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailScreen",
+	"windowTitle": "",
+	"method": "method.4dm",
+	"events": [
+		"onLoad",
+		"onUnload",
+		"onTimer",
+		"onClick",
+		"onDoubleClick",
+		"onSelectionChange",
+		"onDataChange"
+	],
+	"pages": [
+		{
+			"objects": {
+				"bg_main": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 620,
+					"height": 560,
+					"borderRadius": 0,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				}
+			}
+		},
+		{
+			"objects": {
+				"t_head": {
+					"type": "input",
+					"left": 24,
+					"top": 18,
+					"width": 572,
+					"height": 26,
+					"dataSource": "Form.head",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 18,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"m_help": {
+					"type": "input",
+					"left": 24,
+					"top": 46,
+					"width": 572,
+					"height": 34,
+					"dataSource": "Form.help",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"t_l0": {
+					"type": "input",
+					"left": 24,
+					"top": 93,
+					"width": 170,
+					"height": 18,
+					"dataSource": "Form.l0",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_t0": {
+					"type": "input",
+					"left": 200,
+					"top": 90,
+					"width": 396,
+					"height": 22,
+					"dataSource": "Form.t0",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_n0": {
+					"type": "input",
+					"left": 200,
+					"top": 90,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.n0",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_d0": {
+					"type": "input",
+					"left": 200,
+					"top": 90,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.d0",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"dd_p0": {
+					"type": "dropdown",
+					"left": 200,
+					"top": 89,
+					"width": 396,
+					"height": 24,
+					"dataSource": "Form.p0",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"t_l1": {
+					"type": "input",
+					"left": 24,
+					"top": 125,
+					"width": 170,
+					"height": 18,
+					"dataSource": "Form.l1",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_t1": {
+					"type": "input",
+					"left": 200,
+					"top": 122,
+					"width": 396,
+					"height": 22,
+					"dataSource": "Form.t1",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_n1": {
+					"type": "input",
+					"left": 200,
+					"top": 122,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.n1",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_d1": {
+					"type": "input",
+					"left": 200,
+					"top": 122,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.d1",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"dd_p1": {
+					"type": "dropdown",
+					"left": 200,
+					"top": 121,
+					"width": 396,
+					"height": 24,
+					"dataSource": "Form.p1",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"t_l2": {
+					"type": "input",
+					"left": 24,
+					"top": 157,
+					"width": 170,
+					"height": 18,
+					"dataSource": "Form.l2",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_t2": {
+					"type": "input",
+					"left": 200,
+					"top": 154,
+					"width": 396,
+					"height": 22,
+					"dataSource": "Form.t2",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_n2": {
+					"type": "input",
+					"left": 200,
+					"top": 154,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.n2",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_d2": {
+					"type": "input",
+					"left": 200,
+					"top": 154,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.d2",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"dd_p2": {
+					"type": "dropdown",
+					"left": 200,
+					"top": 153,
+					"width": 396,
+					"height": 24,
+					"dataSource": "Form.p2",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"t_l3": {
+					"type": "input",
+					"left": 24,
+					"top": 189,
+					"width": 170,
+					"height": 18,
+					"dataSource": "Form.l3",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_t3": {
+					"type": "input",
+					"left": 200,
+					"top": 186,
+					"width": 396,
+					"height": 22,
+					"dataSource": "Form.t3",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_n3": {
+					"type": "input",
+					"left": 200,
+					"top": 186,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.n3",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_d3": {
+					"type": "input",
+					"left": 200,
+					"top": 186,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.d3",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"dd_p3": {
+					"type": "dropdown",
+					"left": 200,
+					"top": 185,
+					"width": 396,
+					"height": 24,
+					"dataSource": "Form.p3",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"t_l4": {
+					"type": "input",
+					"left": 24,
+					"top": 221,
+					"width": 170,
+					"height": 18,
+					"dataSource": "Form.l4",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_t4": {
+					"type": "input",
+					"left": 200,
+					"top": 218,
+					"width": 396,
+					"height": 22,
+					"dataSource": "Form.t4",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_n4": {
+					"type": "input",
+					"left": 200,
+					"top": 218,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.n4",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_d4": {
+					"type": "input",
+					"left": 200,
+					"top": 218,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.d4",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"dd_p4": {
+					"type": "dropdown",
+					"left": 200,
+					"top": 217,
+					"width": 396,
+					"height": 24,
+					"dataSource": "Form.p4",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"t_l5": {
+					"type": "input",
+					"left": 24,
+					"top": 253,
+					"width": 170,
+					"height": 18,
+					"dataSource": "Form.l5",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_t5": {
+					"type": "input",
+					"left": 200,
+					"top": 250,
+					"width": 396,
+					"height": 22,
+					"dataSource": "Form.t5",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_n5": {
+					"type": "input",
+					"left": 200,
+					"top": 250,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.n5",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_d5": {
+					"type": "input",
+					"left": 200,
+					"top": 250,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.d5",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"dd_p5": {
+					"type": "dropdown",
+					"left": 200,
+					"top": 249,
+					"width": 396,
+					"height": 24,
+					"dataSource": "Form.p5",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"t_l6": {
+					"type": "input",
+					"left": 24,
+					"top": 285,
+					"width": 170,
+					"height": 18,
+					"dataSource": "Form.l6",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_t6": {
+					"type": "input",
+					"left": 200,
+					"top": 282,
+					"width": 396,
+					"height": 22,
+					"dataSource": "Form.t6",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_n6": {
+					"type": "input",
+					"left": 200,
+					"top": 282,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.n6",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"in_d6": {
+					"type": "input",
+					"left": 200,
+					"top": 282,
+					"width": 130,
+					"height": 22,
+					"dataSource": "Form.d6",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"dd_p6": {
+					"type": "dropdown",
+					"left": 200,
+					"top": 281,
+					"width": 396,
+					"height": 24,
+					"dataSource": "Form.p6",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"lb_el": {
+					"type": "listbox",
+					"left": 24,
+					"top": 292,
+					"width": 572,
+					"height": 190,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_el_rows",
+					"currentItemSource": "Form.lb_el_item",
+					"columns": [
+						{
+							"name": "lb_el_c0",
+							"dataSource": "This.label",
+							"width": 190,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_el_h0",
+								"text": "Element",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_el_c1",
+							"dataSource": "This.area",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": true,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_el_h1",
+								"text": "Area m²",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right",
+							"dataSourceTypeHint": "number"
+						},
+						{
+							"name": "lb_el_c2",
+							"dataSource": "This.uValue",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": true,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_el_h2",
+								"text": "U-value",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right",
+							"dataSourceTypeHint": "number"
+						},
+						{
+							"name": "lb_el_c3",
+							"dataSource": "This.condition",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": true,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_el_h3",
+								"text": "Condition 1–5",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							},
+							"dataSourceTypeHint": "number"
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"lb_hits": {
+					"type": "listbox",
+					"left": 24,
+					"top": 322,
+					"width": 572,
+					"height": 160,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_hits_rows",
+					"currentItemSource": "Form.lb_hits_item",
+					"columns": [
+						{
+							"name": "lb_hits_c0",
+							"dataSource": "This.label",
+							"width": 540,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_hits_h0",
+								"text": "Address found",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnFind": {
+					"type": "button",
+					"left": 200,
+					"top": 288,
+					"width": 200,
+					"height": 26,
+					"text": "Find address on the map",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"a_msg": {
+					"type": "input",
+					"left": 24,
+					"top": 488,
+					"width": 572,
+					"height": 32,
+					"dataSource": "Form.message",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"btnCancel": {
+					"type": "button",
+					"left": 380,
+					"top": 524,
+					"width": 104,
+					"height": 26,
+					"text": "Cancel",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"shortcutKey": "[Esc]"
+				},
+				"btnOK": {
+					"type": "button",
+					"left": 492,
+					"top": 524,
+					"width": 104,
+					"height": 26,
+					"text": "Save",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnAlso": {
+					"type": "button",
+					"left": 24,
+					"top": 524,
+					"width": 170,
+					"height": 26,
+					"text": "Save and complete",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				}
+			}
+		}
+	]
+}

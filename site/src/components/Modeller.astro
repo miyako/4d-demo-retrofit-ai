@@ -1,0 +1,91 @@
+---
+// The application's energy model (DD-1.2) for Résidence Les Tilleuls, with the figures of the demonstration data.
+const measures = [
+	['wall', 'External wall insulation', true], ['roof', 'Roof insulation', true], ['window', 'Double-glazed windows', true],
+	['air', 'Airtightness works', true], ['hrv', 'Heat-recovery ventilation', true], ['pump', 'Air-source heat pump', true], ['pv', 'Rooftop solar', true],
+];
+---
+<div class="model" id="model">
+	<fieldset>
+		<legend>Résidence Les Tilleuls, Lyon, 1964</legend>
+		{measures.map(([id, name]) => <label><input type="checkbox" name={id} /> <span>{name}</span></label>)}
+		<div class="quick"><button type="button" data-set="all">Deep retrofit</button><button type="button" data-set="none">As it stands</button></div>
+	</fieldset>
+	<svg viewBox="0 0 560 400" role="img" aria-labelledby="mt"><title id="mt">Section through the building with heat losses</title>
+		<rect y="330" width="560" height="70" fill="#D9D0BE" /><path d="M0 330H560" stroke="#1C2737" stroke-width="2" />
+		<path d="M180 120 280 62 380 120V318H180Z" fill="#FFFEFA" />
+		<g stroke="#8b8b86" stroke-width="3"><path d="M180 160H380M180 199H380M180 239H380M180 278H380" /></g>
+		<g fill="none" stroke-linecap="round"><path data-el="roof" d="M166 126 280 60 394 126" stroke-width="10" /></g>
+		<path data-el="wall" d="M176 124V318M384 124V318" stroke-width="10" fill="none" />
+		<path data-el="window" d="M176 134V152M176 172V190M176 211V229M176 251V269M176 290V308M384 134V152M384 172V190M384 211V229M384 251V269M384 290V308" stroke-width="11" fill="none" />
+		<path data-el="floor" d="M172 324H388" stroke-width="10" fill="none" />
+		<path id="pvp" d="M196 100 262 62" stroke="#27406B" stroke-width="7" stroke-dasharray="15 3" />
+		<g id="arrows"></g>
+		<rect x="225" y="146" width="110" height="104" rx="8" fill="#FFFEFA" stroke="#DDD5C6" />
+		<text x="280" y="186" text-anchor="middle" font-size="34" font-weight="700" id="kwh"></text>
+		<text x="280" y="203" text-anchor="middle" font-size="10.5" fill="#5C6068">kWh/m² primary</text>
+		<rect id="chip" x="265" y="211" width="30" height="30" rx="4" /><text id="band" x="280" y="233" text-anchor="middle" font-size="20" font-weight="700" fill="#fff"></text>
+		<rect x="215" y="346" width="130" height="34" rx="5" fill="#FFFEFA" stroke="#1C2737" /><text id="plant" x="280" y="368" text-anchor="middle" font-size="13" font-weight="600"></text>
+	</svg>
+	<dl aria-live="polite">
+		<div><dt>Energy a year</dt><dd id="mwh"></dd></div>
+		<div><dt>Energy cost a year</dt><dd id="eur"></dd></div>
+		<div><dt>CO₂e a year</dt><dd id="co2"></dd></div>
+	</dl>
+</div>
+<script>
+	const area = { wall: 1061, window: 299, roof: 518, floor: 480 }, u0 = { wall: 1.688, window: 3.4, roof: 1.3, floor: 1.0 };
+	const target: Record<string, number> = { wall: .19, window: 1.3, roof: .13 }, bad = { wall: 1.7, window: 4, roof: 1.5, floor: 1.2, air: 1.1 };
+	const colors: Record<string, string> = { A: '#1F8A67', B: '#5BA35B', C: '#9BB547', D: '#D9AF2B', E: '#E59434', F: '#D9662F', G: '#B9362F' };
+	type Losses = Record<string, number>;
+	function compute(on: Set<string>) {
+		const S = 2400, f = .024 * 2134 * .75, u: Losses = { ...u0 }, loss: Losses = {};
+		for (const k in target) if (on.has(k)) u[k] = target[k];
+		const air = (on.has('air') ? .4 : .85) * (on.has('hrv') ? .3 : 1);
+		for (const k in area) loss[k] = area[k as keyof typeof area] * u[k] * f;
+		loss.air = .34 * air * S * 2.7 * f;
+		const heat = Object.values(loss).reduce((a, b) => a + b), eff = on.has('pump') ? 3.1 : .79;
+		let fuel = (heat + 22 * S) / eff, el = 14 * S;
+		if (on.has('pump')) { el += fuel; fuel = 0; }
+		if (on.has('pv')) el -= Math.min(52 * 1080 * .5, el * .4);
+		const primary = (fuel + el * 1.9) / S, co2 = fuel * .227 + el * .079;
+		const at = (v: number, l: number[]) => { const i = l.findIndex(x => v < x); return i < 0 ? 6 : i; };
+		const band = 'ABCDEFG'[Math.max(at(primary, [70, 110, 180, 250, 330, 420]), at(co2 / S, [6, 11, 30, 50, 70, 100]))];
+		return { u: { ...u, air } as Losses, loss, delivered: fuel + el, primary, co2, cost: fuel * .104 + el * .194, band };
+	}
+	const mix = (a: number[], b: number[], t: number) => `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * t))})`;
+	const heatColor = (t: number) => { t = Math.min(1, t); return t < .5 ? mix([47, 143, 139], [233, 180, 76], t * 2) : mix([233, 180, 76], [194, 59, 44], t * 2 - 1); };
+	const $ = (id: string) => document.getElementById(id)!, box = $('model');
+	const n = (v: number, d = 0) => v.toLocaleString('en-GB', { maximumFractionDigits: d, minimumFractionDigits: d });
+	const tags = [['roof', 'Roof', 420, 84, 1], ['wall', 'Walls', 420, 186, 1], ['floor', 'Ground floor', 420, 296, 1], ['air', 'Air leaks', 140, 142, -1], ['window', 'Windows', 140, 240, -1]] as const;
+	const base = compute(new Set());
+	function draw() {
+		const on = new Set([...box.querySelectorAll<HTMLInputElement>('input:checked')].map(i => i.name)), r = compute(on), total = Object.values(base.loss).reduce((a, b) => a + b);
+		box.querySelectorAll<SVGElement>('[data-el]').forEach(e => { const k = e.dataset.el!; e.setAttribute('stroke', heatColor(r.u[k] / bad[k as keyof typeof bad])); e.setAttribute('stroke-width', String(Math.min(20, 6 + 3.2 / (r.u[k] + .12)))); });
+		$('arrows').innerHTML = tags.map(([k, name, x, y, d]) => { const t = 2 + 40 * r.loss[k] / total, L = 30 * d;
+			return `<path d="M${x - L} ${y - t / 2}H${x}L${x + L / 2.5} ${y}L${x} ${y + t / 2}H${x - L}Z" fill="${heatColor(r.u[k] / bad[k])}"/><text x="${x + 20 * d}" y="${y - 2}" text-anchor="${d > 0 ? 'start' : 'end'}" font-size="14" font-weight="700">${name}</text><text x="${x + 20 * d}" y="${y + 14}" text-anchor="${d > 0 ? 'start' : 'end'}" font-size="12.5">${n(r.loss[k] / 1000)} MWh</text>`; }).join('');
+		$('kwh').textContent = n(r.primary); $('band').textContent = r.band; $('chip').setAttribute('fill', colors[r.band]);
+		$('plant').textContent = on.has('pump') ? 'Heat pump' : 'Gas boiler'; $('pvp').style.display = on.has('pv') ? '' : 'none';
+		$('mwh').textContent = `${n(r.delivered / 1000)} MWh`; $('eur').textContent = `€${n(r.cost)}`; $('co2').textContent = `${n(r.co2 / 1000, 1)} t`;
+	}
+	box.addEventListener('change', draw);
+	box.querySelectorAll<HTMLButtonElement>('[data-set]').forEach(b => b.onclick = () => { box.querySelectorAll<HTMLInputElement>('input').forEach(i => i.checked = b.dataset.set === 'all'); draw(); });
+	draw();
+</script>
+<style>
+	.model { display: grid; grid-template-columns: 250px 1fr; gap: 1.5rem 2.5rem; align-items: center; }
+	fieldset { border: 0; margin: 0; padding: 0; }
+	legend { font-weight: 700; padding: 0; margin-bottom: .75rem; }
+	label { display: flex; gap: .6rem; align-items: center; padding: .35rem 0; cursor: pointer; }
+	input { width: 1.15rem; height: 1.15rem; accent-color: var(--brick); }
+	.quick { display: flex; gap: .5rem; margin-top: 1rem; flex-wrap: wrap; }
+	button { font: inherit; font-size: .9375rem; font-weight: 600; padding: .5rem .9rem; border: 1px solid var(--ink); background: none; color: var(--ink); border-radius: 6px; cursor: pointer; }
+	button:hover { background: var(--ink); color: #fff; }
+	svg { width: 100%; background: #F3F4F0; border-radius: 10px; font-family: inherit; }
+	svg path, svg rect { transition: stroke .3s, fill .3s; }
+	dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-top: 1px solid var(--line); }
+	dl div { padding: 1rem 0 0; }
+	dt { color: var(--soft); font-size: .9375rem; }
+	dd { margin: 0; font-size: clamp(1.3rem, 3vw, 2rem); font-weight: 700; font-variant-numeric: tabular-nums; }
+	@media (max-width: 800px) { .model { grid-template-columns: 1fr; } }
+</style>

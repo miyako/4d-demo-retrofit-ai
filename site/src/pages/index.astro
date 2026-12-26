@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import Modeller from '../components/Modeller.astro';
+import { Image, Picture, getImage } from 'astro:assets';
+import hero from '../assets/hero.jpg';
+import survey from '../assets/survey.jpg';
+import options from '../assets/options.jpg';
+import works from '../assets/works.jpg';
+import street from '../../../docs/screenshots/01-street.png';
+import building from '../../../docs/screenshots/02-building-assessed.png';
+import scenarios from '../../../docs/screenshots/03-scenarios.png';
+import order from '../../../docs/screenshots/06-order-refused-then-placed.png';
+import costs from '../../../docs/screenshots/07-cost-control.png';
+import performance from '../../../docs/screenshots/08-performance.png';
+import blueprint from '../../../docs/screenshots/21-blueprint-street.png';
+import terracotta from '../../../docs/screenshots/26-terracotta-street.png';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
+const repo = 'https://github.com/miyako/4d-demo-retrofit-ai';
+const og = await getImage({ src: hero, width: 1200, format: 'jpg' });
+const docs = [
+	['Investment proposal', 'investment-proposal.pdf', 'Before and after, savings by measure, options, price and return'],
+	['Assessment dossier', 'assessment-dossier.pdf', 'Losses, findings and assessment history'],
+	['Contractor order', 'contractor-order.pdf', 'Scope, dates, value and terms'],
+	['Change order', 'change-order.pdf', 'Cost, price, delay and decision'],
+	['Verification report', 'verification-report.pdf', 'Meters against the projection, month by month'],
+];
+---
+<Base title="Retrofit: renovation consultancy, from survey to proof" description="A native 4D desktop application for building surveys, renovation scenarios, contracts and measured savings." image={og.src}>
+	<header class="hero">
+		<Picture src={hero} formats={['avif', 'webp']} widths={[900, 1600, 2400]} sizes="100vw" alt="Paper model of an apartment block cut open: the left half leaks heat, the right half is insulated and calm" loading="eager" fetchpriority="high" />
+		<nav><strong>Retrofit</strong><span><a href="#model-section">Try it</a><a href="#documents">Documents</a><a href={`${b}/Retrofit-brochure.pdf`}>Brochure</a><a href={repo}>GitHub</a></span></nav>
+		<div class="pitch">
+			<h1>See where the heat goes. Prove that it stopped.</h1>
+			<p>Retrofit runs a renovation consultancy, from the first survey to the energy bill afterwards. A native desktop application built with 4D.</p>
+			<p class="go"><a class="btn" href={repo}>Get the source</a><a href={`${b}/Retrofit-brochure.pdf`}>Read the brochure (PDF)</a></p>
+		</div>
+	</header>
+
+	<main>
+		<section class="wide">
+			<div class="lead"><h2>The portfolio is a street</h2><p>Each façade is a building in your care. Height follows its storeys, colour its energy band, scaffolding means works on site. Below it: only what needs a decision today.</p></div>
+			<a href={street.src}><Image src={street} alt="Start page: fourteen buildings drawn as a street, coloured by energy band, above a list of nine exceptions" widths={[800, 1360, 2720]} sizes="(max-width: 1240px) 94vw, 1200px" /></a>
+		</section>
+
+		<section id="model-section" class="panel">
+			<div class="lead"><h2>Try the scenario modeller</h2><p>Tick the measures. This is the calculation of the application, with the figures of one demonstration building.</p></div>
+			<Modeller />
+		</section>
+
+		<section class="row">
+			<div><Image src={survey} width={560} alt="Paper model of an old wall with heat ribbons escaping" /></div>
+			<div><h2>Survey what is there</h2><p>Walls, windows, roof, floor and air leaks, with area, U-value and condition. The assessment turns them into a band, a cost and a carbon figure. Older assessments stay on record.</p><p>Local climate comes from Open-Meteo, and the bands of nearby homes from the French public register.</p></div>
+			<a class="shot" href={building.src}><Image src={building} alt="Building page: section with heat losses, survey findings, energy band and comparison with nearby homes" widths={[800, 1360, 2720]} sizes="(max-width: 1240px) 94vw, 1200px" /></a>
+		</section>
+
+		<section class="row flip">
+			<div><Image src={options} width={560} alt="Three paper houses with three levels of renovation" /></div>
+			<div><h2>Compare before you promise</h2><p>Each measure is calculated after the ones before it, so savings are never counted twice. The heat pump is sized for the insulated building.</p><p>Net cost, payback and present value stand side by side. The option you choose becomes a priced quotation.</p></div>
+			<a class="shot" href={scenarios.src}><Image src={scenarios} alt="Scenario page: measures, section before and after, savings waterfall and comparison of two scenarios" widths={[800, 1360, 2720]} sizes="(max-width: 1240px) 94vw, 1200px" /></a>
+		</section>
+
+		<section class="row">
+			<div><Image src={works} width={560} alt="Paper model of a school in scaffolding" /></div>
+			<div><h2>Keep the works honest</h2><p>An order is refused when the firm has no free crew, its insurance ends too early or the budget is spent. The message says why, and until when.</p><p>A change order moves budget, contract and programme together, or not at all.</p></div>
+			<div class="pair"><a href={order.src}><Image src={order} alt="Works page: programme of four projects; one contractor refused, another accepted" widths={[600, 1200]} sizes="(max-width: 800px) 94vw, 590px" /></a><a href={costs.src}><Image src={costs} alt="Cost page: waterfall from quotation to forecast margin" widths={[600, 1200]} sizes="(max-width: 800px) 94vw, 590px" /></a></div>
+		</section>
+
+		<section class="wide">
+			<div class="lead"><h2>Then check the meters</h2><p>Metered energy is compared with the projection, corrected for the weather. This office in Chambéry uses 23 % more than projected, so it comes back to the start page.</p></div>
+			<a href={performance.src}><Image src={performance} alt="Performance page: monthly metered energy, projection and gap" widths={[800, 1360, 2720]} sizes="(max-width: 1240px) 94vw, 1200px" /></a>
+		</section>
+
+		<section id="documents" class="docs">
+			<div><h2>Documents to sign</h2><p>Written by the application from its own data, numbered and versioned. A reprint is identical.</p></div>
+			<ul>{docs.map(([t, f, d]) => <li><a href={`${b}/samples/${f}`}>{t}</a><span>{d}</span></li>)}</ul>
+		</section>
+
+		<section class="wide">
+			<div class="lead"><h2>Your light, your colours</h2><p>Three theme families, each light and dark. Printed documents always keep their own colours.</p></div>
+			<div class="pair"><Image src={blueprint} alt="Blueprint, the dark drafting theme" widths={[600, 1200]} sizes="(max-width: 800px) 94vw, 590px" /><Image src={terracotta} alt="Terracotta, a light theme" widths={[600, 1200]} sizes="(max-width: 800px) 94vw, 590px" /></div>
+		</section>
+
+		<section class="open">
+			<div><h2>Open it yourself</h2><p>You need 4D 21.3 on macOS. Demonstration data is created at first start, and a guided tour follows one building from survey to signed contract.</p>
+			<p><a class="btn" href={repo}>Source on GitHub</a></p></div>
+			<ul><li>158 automated checks passed on a new data file</li><li>59 more inside the running application, before and after reopening</li><li>Compiled for Apple and Intel processors</li><li><a href={`${repo}/blob/main/docs/limitations.md`}>What it does not do</a></li></ul>
+		</section>
+	</main>
+	<footer>
+		<p>All clients, firms, people and buildings are fictional. The energy band is an estimate, not a regulated certificate.</p>
+		<p>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Certificates: <a href="https://data.ademe.fr/">ADEME</a> (Licence Ouverte 2.0). Paper-model pictures were generated with AI.</p>
+	</footer>
+</Base>
+<style>
+	.hero { position: relative; min-height: min(56.25vw, 92vh); display: flex; flex-direction: column; overflow: hidden; background: #EDE6DA; }
+	.hero :global(picture) { position: absolute; inset: 0; }
+	.hero :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: 70% 60%; }
+	nav { position: relative; display: flex; justify-content: space-between; align-items: baseline; padding: 1.5rem clamp(1.2rem, 5vw, 5rem); }
+	nav strong { font-size: 1.35rem; } nav span { display: flex; gap: 1.6rem; } nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: .98rem; } nav a:hover { text-decoration: underline; }
+	.pitch { position: relative; margin: auto 0; padding: 1rem clamp(1.2rem, 5vw, 5rem) 5rem; max-width: min(46vw, 47rem); }
+	h1 { font-size: clamp(2.3rem, 4.3vw, 4.4rem); font-weight: 700; }
+	.pitch p { font-size: clamp(1.05rem, 1.35vw, 1.3rem); margin-top: 1.3rem; max-width: 32rem; }
+	.go { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; }
+	.go a:not(.btn) { color: var(--ink); font-weight: 600; font-size: 1.05rem; }
+	.btn { display: inline-block; background: var(--navy); color: #fff; padding: .75rem 1.3rem; border-radius: 7px; font-weight: 600; text-decoration: none; font-size: 1.05rem; } .btn:hover { background: var(--brick); }
+	main { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+	section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+	h2 { font-size: clamp(1.75rem, 3.3vw, 2.7rem); font-weight: 700; }
+	h2 + p, p + p { margin-top: .9rem; } section p { max-width: 36rem; color: #3b4452; }
+	.lead { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; align-items: end; margin-bottom: 2rem; } .lead p { margin: 0; }
+	.wide > a :global(img), .shot :global(img), .pair :global(img) { border-radius: 10px; border: 1px solid var(--line); box-shadow: 0 18px 40px -22px rgb(28 39 55 / .45); width: 100%; }
+	.panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(1.4rem, 4vw, 3.2rem); }
+	.row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; align-items: center; }
+	.row > div:first-child :global(img) { mix-blend-mode: multiply; } .flip > div:first-child { order: 2; } .shot, .row .pair { grid-column: 1 / -1; order: 3; }
+	.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+	.docs, .open { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem 4rem; }
+	ul { list-style: none; margin: 0; padding: 0; } li { border-top: 1px solid var(--line); padding: .95rem 0; }
+	.docs li { display: grid; grid-template-columns: 13rem 1fr; gap: .2rem 1rem; } .docs a { font-weight: 700; } .docs span { color: var(--soft); }
+	footer { border-top: 1px solid var(--line); padding: 2rem max(20px, calc((100vw - 1200px) / 2)) 3rem; font-size: .9rem; color: var(--soft); } footer p + p { margin-top: .4rem; }
+	@media (max-width: 800px) {
+		.hero { min-height: 0; } .hero :global(picture) { position: static; order: 3; } .hero :global(img) { height: 62vw; object-position: 82% 50%; }
+		.pitch { max-width: none; padding-bottom: 1.5rem; } nav span a:nth-child(-n+2) { display: none; }
+		.lead, .row, .pair, .docs, .open, .docs li { grid-template-columns: 1fr; } .flip > div:first-child { order: 0; }
+	}
+</style>

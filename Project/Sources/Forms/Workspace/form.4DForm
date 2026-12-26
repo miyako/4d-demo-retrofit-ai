@@ -1,0 +1,5270 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"width": 1360,
+	"height": 850,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailScreen",
+	"windowTitle": "Retrofit",
+	"method": "method.4dm",
+	"events": [
+		"onLoad",
+		"onUnload",
+		"onTimer",
+		"onClick",
+		"onDoubleClick",
+		"onSelectionChange",
+		"onDataChange"
+	],
+	"menuBar": "Menu Bar #1",
+	"pages": [
+		{
+			"objects": {
+				"bg_main": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 1360,
+					"height": 850,
+					"borderRadius": 0,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"bar_top": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 1360,
+					"height": 54,
+					"borderRadius": 0,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"s_brand": {
+					"type": "text",
+					"left": 20,
+					"top": 8,
+					"width": 140,
+					"height": 26,
+					"text": "Retrofit",
+					"fontFamily": "Avenir Next",
+					"fontSize": 21,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"s_sub": {
+					"type": "input",
+					"left": 21,
+					"top": 33,
+					"width": 170,
+					"height": 16,
+					"dataSource": "Form.asOf",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"navPic": {
+					"type": "input",
+					"left": 196,
+					"top": 0,
+					"width": 1150,
+					"height": 54,
+					"dataSource": "Form.navPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"a_crumb": {
+					"type": "input",
+					"left": 20,
+					"top": 62,
+					"width": 700,
+					"height": 16,
+					"dataSource": "Form.crumb",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"t_title": {
+					"type": "input",
+					"left": 20,
+					"top": 78,
+					"width": 900,
+					"height": 28,
+					"dataSource": "Form.title",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 20,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"dd_property": {
+					"type": "dropdown",
+					"left": 1010,
+					"top": 74,
+					"width": 210,
+					"height": 24,
+					"dataSource": "Form.dd_property",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnTour": {
+					"type": "button",
+					"left": 1230,
+					"top": 73,
+					"width": 110,
+					"height": 26,
+					"text": "Guided tour",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_status": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 778,
+					"width": 1320,
+					"height": 62,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_tourTitle": {
+					"type": "input",
+					"left": 34,
+					"top": 784,
+					"width": 900,
+					"height": 18,
+					"dataSource": "Form.tourTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"m_tourText": {
+					"type": "input",
+					"left": 34,
+					"top": 803,
+					"width": 930,
+					"height": 34,
+					"dataSource": "Form.tourText",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"btnTourDo": {
+					"type": "button",
+					"left": 984,
+					"top": 796,
+					"width": 110,
+					"height": 26,
+					"text": "Do it for me",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnTourBack": {
+					"type": "button",
+					"left": 1098,
+					"top": 796,
+					"width": 70,
+					"height": 26,
+					"text": "Back",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnTourNext": {
+					"type": "button",
+					"left": 1172,
+					"top": 796,
+					"width": 70,
+					"height": 26,
+					"text": "Next",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnTourEnd": {
+					"type": "button",
+					"left": 1246,
+					"top": 796,
+					"width": 82,
+					"height": 26,
+					"text": "End tour",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"sc_1": {
+					"type": "button",
+					"left": -90,
+					"top": 0,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "1",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_2": {
+					"type": "button",
+					"left": -90,
+					"top": 30,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "2",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_3": {
+					"type": "button",
+					"left": -90,
+					"top": 60,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "3",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_4": {
+					"type": "button",
+					"left": -90,
+					"top": 90,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "4",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_5": {
+					"type": "button",
+					"left": -90,
+					"top": 120,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "5",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_6": {
+					"type": "button",
+					"left": -90,
+					"top": 150,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "6",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_7": {
+					"type": "button",
+					"left": -90,
+					"top": 180,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "7",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_8": {
+					"type": "button",
+					"left": -90,
+					"top": 210,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "8",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_9": {
+					"type": "button",
+					"left": -90,
+					"top": 240,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "9",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_10": {
+					"type": "button",
+					"left": -90,
+					"top": 270,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "0",
+					"events": [
+						"onClick"
+					]
+				},
+				"sc_find": {
+					"type": "button",
+					"left": -90,
+					"top": 330,
+					"width": 20,
+					"height": 20,
+					"text": "",
+					"shortcutAccel": true,
+					"shortcutKey": "f",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		},
+		{
+			"objects": {
+				"m_streetSum": {
+					"type": "input",
+					"left": 20,
+					"top": 112,
+					"width": 690,
+					"height": 18,
+					"dataSource": "Form.streetSummary",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"in_filter": {
+					"type": "input",
+					"left": 720,
+					"top": 110,
+					"width": 210,
+					"height": 22,
+					"dataSource": "Form.filter",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"placeholder": "Name, town or client, then Tab"
+				},
+				"dd_band": {
+					"type": "dropdown",
+					"left": 938,
+					"top": 109,
+					"width": 120,
+					"height": 24,
+					"dataSource": "Form.dd_band",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"dd_order": {
+					"type": "dropdown",
+					"left": 1064,
+					"top": 109,
+					"width": 140,
+					"height": 24,
+					"dataSource": "Form.dd_order",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnNewBuilding": {
+					"type": "button",
+					"left": 1214,
+					"top": 108,
+					"width": 126,
+					"height": 26,
+					"text": "New building…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_street": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 140,
+					"width": 1320,
+					"height": 300,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"streetPic": {
+					"type": "input",
+					"left": 25,
+					"top": 145,
+					"width": 1310,
+					"height": 290,
+					"dataSource": "Form.streetPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden",
+					"tooltip": "Click a building to select it, double-click to open it"
+				},
+				"card_exc": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 450,
+					"width": 790,
+					"height": 318,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_excT": {
+					"type": "text",
+					"left": 34,
+					"top": 458,
+					"width": 400,
+					"height": 20,
+					"text": "Needs a decision",
+					"fontFamily": "Avenir Next",
+					"fontSize": 14,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"m_excN": {
+					"type": "input",
+					"left": 460,
+					"top": 461,
+					"width": 336,
+					"height": 16,
+					"dataSource": "Form.excNote",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "right",
+					"multiline": "no"
+				},
+				"lb_exc": {
+					"type": "listbox",
+					"left": 26,
+					"top": 482,
+					"width": 778,
+					"height": 280,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_exc_rows",
+					"currentItemSource": "Form.lb_exc_item",
+					"columns": [
+						{
+							"name": "lb_exc_c0",
+							"dataSource": "This.kind",
+							"width": 130,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_exc_h0",
+								"text": "What",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_exc_c1",
+							"dataSource": "This.what",
+							"width": 398,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_exc_h1",
+								"text": "Detail",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_exc_c2",
+							"dataSource": "This.site",
+							"width": 230,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_exc_h2",
+								"text": "Building",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"card_plaque": {
+					"type": "rectangle",
+					"left": 820,
+					"top": 450,
+					"width": 520,
+					"height": 318,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_pName": {
+					"type": "input",
+					"left": 836,
+					"top": 460,
+					"width": 488,
+					"height": 24,
+					"dataSource": "Form.plaque.name",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 17,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"m_pAddr": {
+					"type": "input",
+					"left": 836,
+					"top": 485,
+					"width": 488,
+					"height": 32,
+					"dataSource": "Form.plaque.address",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"plaquePic": {
+					"type": "input",
+					"left": 830,
+					"top": 520,
+					"width": 500,
+					"height": 104,
+					"dataSource": "Form.plaquePic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"a_pStage": {
+					"type": "input",
+					"left": 836,
+					"top": 632,
+					"width": 488,
+					"height": 18,
+					"dataSource": "Form.plaque.stage",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"t_pText": {
+					"type": "input",
+					"left": 836,
+					"top": 654,
+					"width": 488,
+					"height": 66,
+					"dataSource": "Form.plaque.text",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"btnOpen": {
+					"type": "button",
+					"left": 836,
+					"top": 730,
+					"width": 150,
+					"height": 26,
+					"text": "Open building",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnContinue": {
+					"type": "button",
+					"left": 992,
+					"top": 730,
+					"width": 190,
+					"height": 26,
+					"text": "Go to the next step",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_section": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 660,
+					"height": 446,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"sectionPic": {
+					"type": "input",
+					"left": 25,
+					"top": 117,
+					"width": 650,
+					"height": 436,
+					"dataSource": "Form.sectionPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden",
+					"tooltip": "Click a part of the building to see its survey findings"
+				},
+				"card_surveys": {
+					"type": "rectangle",
+					"left": 690,
+					"top": 112,
+					"width": 650,
+					"height": 178,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_survT": {
+					"type": "text",
+					"left": 704,
+					"top": 119,
+					"width": 200,
+					"height": 18,
+					"text": "Surveys",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_surveys": {
+					"type": "listbox",
+					"left": 696,
+					"top": 140,
+					"width": 316,
+					"height": 144,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_surveys_rows",
+					"currentItemSource": "Form.lb_surveys_item",
+					"columns": [
+						{
+							"name": "lb_surveys_c0",
+							"dataSource": "This.number",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_surveys_h0",
+								"text": "Number",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_surveys_c1",
+							"dataSource": "This.status",
+							"width": 80,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_surveys_h1",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_surveys_c2",
+							"dataSource": "This.date",
+							"width": 116,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_surveys_h2",
+								"text": "Visit",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"t_asmT": {
+					"type": "text",
+					"left": 1026,
+					"top": 119,
+					"width": 200,
+					"height": 18,
+					"text": "Assessments",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_asm": {
+					"type": "listbox",
+					"left": 1018,
+					"top": 140,
+					"width": 316,
+					"height": 144,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_asm_rows",
+					"currentItemSource": "Form.lb_asm_item",
+					"columns": [
+						{
+							"name": "lb_asm_c0",
+							"dataSource": "This.number",
+							"width": 112,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_asm_h0",
+								"text": "Number",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_asm_c1",
+							"dataSource": "This.band",
+							"width": 48,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_asm_h1",
+								"text": "Band",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_asm_c2",
+							"dataSource": "This.intensity",
+							"width": 62,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_asm_h2",
+								"text": "kWh/m²",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_asm_c3",
+							"dataSource": "This.status",
+							"width": 78,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_asm_h3",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"card_elements": {
+					"type": "rectangle",
+					"left": 690,
+					"top": 300,
+					"width": 650,
+					"height": 214,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_elT": {
+					"type": "input",
+					"left": 704,
+					"top": 307,
+					"width": 620,
+					"height": 18,
+					"dataSource": "Form.elementsTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"lb_elements": {
+					"type": "listbox",
+					"left": 696,
+					"top": 328,
+					"width": 638,
+					"height": 180,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_elements_rows",
+					"currentItemSource": "Form.lb_elements_item",
+					"columns": [
+						{
+							"name": "lb_elements_c0",
+							"dataSource": "This.label",
+							"width": 160,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_elements_h0",
+								"text": "Element",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_elements_c1",
+							"dataSource": "This.area",
+							"width": 66,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_elements_h1",
+								"text": "Area m²",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_elements_c2",
+							"dataSource": "This.u",
+							"width": 60,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_elements_h2",
+								"text": "U-value",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_elements_c3",
+							"dataSource": "This.condition",
+							"width": 108,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_elements_h3",
+								"text": "Condition",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_elements_c4",
+							"dataSource": "This.remark",
+							"width": 226,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_elements_h4",
+								"text": "Remark",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnSurvey": {
+					"type": "button",
+					"left": 690,
+					"top": 524,
+					"width": 124,
+					"height": 26,
+					"text": "New survey…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnRecord": {
+					"type": "button",
+					"left": 818,
+					"top": 524,
+					"width": 124,
+					"height": 26,
+					"text": "Findings…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnAssess": {
+					"type": "button",
+					"left": 946,
+					"top": 524,
+					"width": 132,
+					"height": 26,
+					"text": "Issue assessment",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnDossier": {
+					"type": "button",
+					"left": 1082,
+					"top": 524,
+					"width": 110,
+					"height": 26,
+					"text": "Dossier PDF",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnClimate": {
+					"type": "button",
+					"left": 1196,
+					"top": 524,
+					"width": 70,
+					"height": 26,
+					"text": "Climate",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnNeighbours": {
+					"type": "button",
+					"left": 1268,
+					"top": 524,
+					"width": 72,
+					"height": 26,
+					"text": "Nearby",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_ladder": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 568,
+					"width": 660,
+					"height": 200,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_ladder": {
+					"type": "input",
+					"left": 34,
+					"top": 575,
+					"width": 630,
+					"height": 18,
+					"dataSource": "Form.ladderTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"ladderPic": {
+					"type": "input",
+					"left": 30,
+					"top": 594,
+					"width": 640,
+					"height": 104,
+					"dataSource": "Form.ladderPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"m_facts": {
+					"type": "input",
+					"left": 34,
+					"top": 702,
+					"width": 630,
+					"height": 60,
+					"dataSource": "Form.facts",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"card_near": {
+					"type": "rectangle",
+					"left": 690,
+					"top": 568,
+					"width": 650,
+					"height": 200,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_nearT": {
+					"type": "input",
+					"left": 704,
+					"top": 575,
+					"width": 622,
+					"height": 18,
+					"dataSource": "Form.nearTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"nearPic": {
+					"type": "input",
+					"left": 700,
+					"top": 596,
+					"width": 630,
+					"height": 146,
+					"dataSource": "Form.nearPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"m_near": {
+					"type": "input",
+					"left": 704,
+					"top": 745,
+					"width": 622,
+					"height": 16,
+					"dataSource": "Form.nearNote",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"textAlign": "left",
+					"multiline": "no"
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_scn": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 320,
+					"height": 214,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_scnT": {
+					"type": "text",
+					"left": 34,
+					"top": 119,
+					"width": 200,
+					"height": 18,
+					"text": "Scenarios",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_scn": {
+					"type": "listbox",
+					"left": 26,
+					"top": 140,
+					"width": 308,
+					"height": 146,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_scn_rows",
+					"currentItemSource": "Form.lb_scn_item",
+					"columns": [
+						{
+							"name": "lb_scn_c0",
+							"dataSource": "This.name",
+							"width": 160,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_scn_h0",
+								"text": "Name",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_scn_c1",
+							"dataSource": "This.bands",
+							"width": 54,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_scn_h1",
+								"text": "Bands",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_scn_c2",
+							"dataSource": "This.status",
+							"width": 74,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_scn_h2",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnScnNew": {
+					"type": "button",
+					"left": 26,
+					"top": 292,
+					"width": 100,
+					"height": 26,
+					"text": "New…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnScnCopy": {
+					"type": "button",
+					"left": 130,
+					"top": 292,
+					"width": 100,
+					"height": 26,
+					"text": "Duplicate",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_assume": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 336,
+					"width": 320,
+					"height": 160,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_asT": {
+					"type": "text",
+					"left": 34,
+					"top": 343,
+					"width": 200,
+					"height": 18,
+					"text": "Assumptions",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"m_as0": {
+					"type": "text",
+					"left": 34,
+					"top": 368,
+					"width": 180,
+					"height": 18,
+					"text": "Grant, % of investment",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_as0": {
+					"type": "input",
+					"left": 226,
+					"top": 365,
+					"width": 98,
+					"height": 22,
+					"dataSource": "Form.assume.grantPct",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"m_as1": {
+					"type": "text",
+					"left": 34,
+					"top": 392,
+					"width": 180,
+					"height": 18,
+					"text": "Discount rate, %",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_as1": {
+					"type": "input",
+					"left": 226,
+					"top": 389,
+					"width": 98,
+					"height": 22,
+					"dataSource": "Form.assume.discountPct",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"m_as2": {
+					"type": "text",
+					"left": 34,
+					"top": 416,
+					"width": 180,
+					"height": 18,
+					"text": "Energy price growth, %",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_as2": {
+					"type": "input",
+					"left": 226,
+					"top": 413,
+					"width": 98,
+					"height": 22,
+					"dataSource": "Form.assume.escalationPct",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"m_as3": {
+					"type": "text",
+					"left": 34,
+					"top": 440,
+					"width": 180,
+					"height": 18,
+					"text": "Horizon, years",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_as3": {
+					"type": "input",
+					"left": 226,
+					"top": 437,
+					"width": 98,
+					"height": 22,
+					"dataSource": "Form.assume.horizonYears",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"btnAssume": {
+					"type": "button",
+					"left": 226,
+					"top": 463,
+					"width": 98,
+					"height": 26,
+					"text": "Apply",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_quo": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 506,
+					"width": 320,
+					"height": 262,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_quoT": {
+					"type": "text",
+					"left": 34,
+					"top": 513,
+					"width": 200,
+					"height": 18,
+					"text": "Quotations",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_quo": {
+					"type": "listbox",
+					"left": 26,
+					"top": 534,
+					"width": 308,
+					"height": 166,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_quo_rows",
+					"currentItemSource": "Form.lb_quo_item",
+					"columns": [
+						{
+							"name": "lb_quo_c0",
+							"dataSource": "This.number",
+							"width": 116,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_quo_h0",
+								"text": "Number",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_quo_c1",
+							"dataSource": "This.net",
+							"width": 88,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_quo_h1",
+								"text": "Amount",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_quo_c2",
+							"dataSource": "This.status",
+							"width": 84,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_quo_h2",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnQuote": {
+					"type": "button",
+					"left": 26,
+					"top": 706,
+					"width": 100,
+					"height": 26,
+					"text": "Draft quote",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnIssueQ": {
+					"type": "button",
+					"left": 130,
+					"top": 706,
+					"width": 100,
+					"height": 26,
+					"text": "Issue + PDF",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnAccept": {
+					"type": "button",
+					"left": 26,
+					"top": 736,
+					"width": 100,
+					"height": 26,
+					"text": "Accept",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnDecline": {
+					"type": "button",
+					"left": 130,
+					"top": 736,
+					"width": 100,
+					"height": 26,
+					"text": "Decline",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnProposal": {
+					"type": "button",
+					"left": 234,
+					"top": 706,
+					"width": 98,
+					"height": 26,
+					"text": "PDF again",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_meas": {
+					"type": "rectangle",
+					"left": 350,
+					"top": 112,
+					"width": 488,
+					"height": 384,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_measT": {
+					"type": "input",
+					"left": 364,
+					"top": 119,
+					"width": 460,
+					"height": 18,
+					"dataSource": "Form.measuresTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"lb_meas": {
+					"type": "listbox",
+					"left": 356,
+					"top": 140,
+					"width": 476,
+					"height": 318,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_meas_rows",
+					"currentItemSource": "Form.lb_meas_item",
+					"columns": [
+						{
+							"name": "lb_meas_c0",
+							"dataSource": "This.on",
+							"width": 26,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": true,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_meas_h0",
+								"text": "",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							},
+							"dataSourceTypeHint": "boolean",
+							"controlType": "checkbox",
+							"controlTitle": ""
+						},
+						{
+							"name": "lb_meas_c1",
+							"dataSource": "This.name",
+							"width": 192,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_meas_h1",
+								"text": "Measure",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_meas_c2",
+							"dataSource": "This.quantity",
+							"width": 66,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": true,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_meas_h2",
+								"text": "Quantity",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right",
+							"dataSourceTypeHint": "number"
+						},
+						{
+							"name": "lb_meas_c3",
+							"dataSource": "This.unit",
+							"width": 38,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_meas_h3",
+								"text": "Unit",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_meas_c4",
+							"dataSource": "This.unitCost",
+							"width": 62,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_meas_h4",
+								"text": "Unit cost",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_meas_c5",
+							"dataSource": "This.cost",
+							"width": 76,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_meas_h5",
+								"text": "Cost",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"a_warn": {
+					"type": "input",
+					"left": 364,
+					"top": 462,
+					"width": 460,
+					"height": 30,
+					"dataSource": "Form.warning",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"card_scnSec": {
+					"type": "rectangle",
+					"left": 848,
+					"top": 112,
+					"width": 492,
+					"height": 384,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"scnPic": {
+					"type": "input",
+					"left": 853,
+					"top": 117,
+					"width": 482,
+					"height": 326,
+					"dataSource": "Form.scnPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"t_scnRes": {
+					"type": "input",
+					"left": 864,
+					"top": 446,
+					"width": 464,
+					"height": 46,
+					"dataSource": "Form.scenarioText",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"card_wfall": {
+					"type": "rectangle",
+					"left": 350,
+					"top": 506,
+					"width": 488,
+					"height": 262,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_wfT": {
+					"type": "text",
+					"left": 364,
+					"top": 513,
+					"width": 460,
+					"height": 18,
+					"text": "Energy a year, measure by measure (MWh)",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"wfPic": {
+					"type": "input",
+					"left": 355,
+					"top": 534,
+					"width": 478,
+					"height": 230,
+					"dataSource": "Form.wfPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"card_cmp": {
+					"type": "rectangle",
+					"left": 848,
+					"top": 506,
+					"width": 492,
+					"height": 262,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_cmpT": {
+					"type": "text",
+					"left": 864,
+					"top": 513,
+					"width": 460,
+					"height": 18,
+					"text": "Compare scenarios (click a row)",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"cmpPic": {
+					"type": "input",
+					"left": 853,
+					"top": 536,
+					"width": 482,
+					"height": 228,
+					"dataSource": "Form.cmpPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_gantt": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 1320,
+					"height": 278,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"ganttPic": {
+					"type": "input",
+					"left": 25,
+					"top": 117,
+					"width": 1310,
+					"height": 268,
+					"dataSource": "Form.ganttPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden",
+					"tooltip": "Click a phase to select it"
+				},
+				"card_phases": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 400,
+					"width": 560,
+					"height": 368,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_phT": {
+					"type": "input",
+					"left": 34,
+					"top": 407,
+					"width": 530,
+					"height": 18,
+					"dataSource": "Form.phasesTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"lb_phases": {
+					"type": "listbox",
+					"left": 26,
+					"top": 430,
+					"width": 548,
+					"height": 268,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_phases_rows",
+					"currentItemSource": "Form.lb_phases_item",
+					"columns": [
+						{
+							"name": "lb_phases_c0",
+							"dataSource": "This.name",
+							"width": 172,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_phases_h0",
+								"text": "Phase",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_phases_c1",
+							"dataSource": "This.status",
+							"width": 78,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_phases_h1",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_phases_c2",
+							"dataSource": "This.when",
+							"width": 130,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_phases_h2",
+								"text": "Planned",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_phases_c3",
+							"dataSource": "This.budget",
+							"width": 76,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_phases_h3",
+								"text": "Budget",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_phases_c4",
+							"dataSource": "This.ordered",
+							"width": 76,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_phases_h4",
+								"text": "Ordered",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnPhStart": {
+					"type": "button",
+					"left": 26,
+					"top": 704,
+					"width": 120,
+					"height": 26,
+					"text": "Start phase",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnPhDone": {
+					"type": "button",
+					"left": 150,
+					"top": 704,
+					"width": 120,
+					"height": 26,
+					"text": "Complete phase",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnPrjCancel": {
+					"type": "button",
+					"left": 454,
+					"top": 704,
+					"width": 120,
+					"height": 26,
+					"text": "Cancel project",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"m_phNote": {
+					"type": "input",
+					"left": 34,
+					"top": 736,
+					"width": 530,
+					"height": 28,
+					"dataSource": "Form.phaseNote",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"card_orders": {
+					"type": "rectangle",
+					"left": 590,
+					"top": 400,
+					"width": 430,
+					"height": 368,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_ordT": {
+					"type": "text",
+					"left": 604,
+					"top": 407,
+					"width": 300,
+					"height": 18,
+					"text": "Contractor orders",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_orders": {
+					"type": "listbox",
+					"left": 596,
+					"top": 430,
+					"width": 418,
+					"height": 268,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_orders_rows",
+					"currentItemSource": "Form.lb_orders_item",
+					"columns": [
+						{
+							"name": "lb_orders_c0",
+							"dataSource": "This.firm",
+							"width": 170,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_orders_h0",
+								"text": "Contractor",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_orders_c1",
+							"dataSource": "This.phase",
+							"width": 88,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_orders_h1",
+								"text": "Phase",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_orders_c2",
+							"dataSource": "This.amount",
+							"width": 70,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_orders_h2",
+								"text": "Amount",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_orders_c3",
+							"dataSource": "This.status",
+							"width": 72,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_orders_h3",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnCommit": {
+					"type": "button",
+					"left": 596,
+					"top": 704,
+					"width": 130,
+					"height": 26,
+					"text": "Place order…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnOrdCancel": {
+					"type": "button",
+					"left": 730,
+					"top": 704,
+					"width": 110,
+					"height": 26,
+					"text": "Cancel order",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnOrdPDF": {
+					"type": "button",
+					"left": 844,
+					"top": 704,
+					"width": 110,
+					"height": 26,
+					"text": "Order PDF",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_mat": {
+					"type": "rectangle",
+					"left": 1030,
+					"top": 400,
+					"width": 310,
+					"height": 368,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_matT": {
+					"type": "text",
+					"left": 1044,
+					"top": 407,
+					"width": 280,
+					"height": 18,
+					"text": "Material for this project",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_res": {
+					"type": "listbox",
+					"left": 1036,
+					"top": 430,
+					"width": 298,
+					"height": 268,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_res_rows",
+					"currentItemSource": "Form.lb_res_item",
+					"columns": [
+						{
+							"name": "lb_res_c0",
+							"dataSource": "This.name",
+							"width": 136,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_res_h0",
+								"text": "Material",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_res_c1",
+							"dataSource": "This.quantity",
+							"width": 70,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_res_h1",
+								"text": "Quantity",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_res_c2",
+							"dataSource": "This.status",
+							"width": 76,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_res_h2",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnToStock": {
+					"type": "button",
+					"left": 1036,
+					"top": 704,
+					"width": 150,
+					"height": 26,
+					"text": "Go to stock",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_cost": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 900,
+					"height": 330,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_costT": {
+					"type": "input",
+					"left": 34,
+					"top": 119,
+					"width": 700,
+					"height": 18,
+					"dataSource": "Form.costTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"costPic": {
+					"type": "input",
+					"left": 25,
+					"top": 140,
+					"width": 890,
+					"height": 298,
+					"dataSource": "Form.costPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"card_costTxt": {
+					"type": "rectangle",
+					"left": 930,
+					"top": 112,
+					"width": 410,
+					"height": 330,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_costHead": {
+					"type": "input",
+					"left": 946,
+					"top": 122,
+					"width": 380,
+					"height": 26,
+					"dataSource": "Form.costHead",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 18,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"m_costSub": {
+					"type": "input",
+					"left": 946,
+					"top": 150,
+					"width": 380,
+					"height": 34,
+					"dataSource": "Form.costSub",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"t_costTxt": {
+					"type": "input",
+					"left": 946,
+					"top": 188,
+					"width": 380,
+					"height": 246,
+					"dataSource": "Form.costText",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"card_chg": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 452,
+					"width": 660,
+					"height": 316,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_chgT": {
+					"type": "text",
+					"left": 34,
+					"top": 459,
+					"width": 300,
+					"height": 18,
+					"text": "Change orders",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_chg": {
+					"type": "listbox",
+					"left": 26,
+					"top": 482,
+					"width": 648,
+					"height": 240,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_chg_rows",
+					"currentItemSource": "Form.lb_chg_item",
+					"columns": [
+						{
+							"name": "lb_chg_c0",
+							"dataSource": "This.number",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_chg_h0",
+								"text": "Number",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_chg_c1",
+							"dataSource": "This.title",
+							"width": 190,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_chg_h1",
+								"text": "Change",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_chg_c2",
+							"dataSource": "This.phase",
+							"width": 116,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_chg_h2",
+								"text": "Phase",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_chg_c3",
+							"dataSource": "This.cost",
+							"width": 66,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_chg_h3",
+								"text": "Cost",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_chg_c4",
+							"dataSource": "This.client",
+							"width": 66,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_chg_h4",
+								"text": "Price",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_chg_c5",
+							"dataSource": "This.days",
+							"width": 36,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_chg_h5",
+								"text": "Days",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_chg_c6",
+							"dataSource": "This.status",
+							"width": 54,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_chg_h6",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnChgNew": {
+					"type": "button",
+					"left": 26,
+					"top": 730,
+					"width": 130,
+					"height": 26,
+					"text": "Raise change…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"dd_approver": {
+					"type": "dropdown",
+					"left": 330,
+					"top": 731,
+					"width": 164,
+					"height": 24,
+					"dataSource": "Form.dd_approver",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnChgOK": {
+					"type": "button",
+					"left": 500,
+					"top": 730,
+					"width": 84,
+					"height": 26,
+					"text": "Approve",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnChgNo": {
+					"type": "button",
+					"left": 588,
+					"top": 730,
+					"width": 84,
+					"height": 26,
+					"text": "Reject",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_inv": {
+					"type": "rectangle",
+					"left": 690,
+					"top": 452,
+					"width": 650,
+					"height": 316,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_invT": {
+					"type": "text",
+					"left": 704,
+					"top": 459,
+					"width": 300,
+					"height": 18,
+					"text": "Contractor invoices",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_inv": {
+					"type": "listbox",
+					"left": 696,
+					"top": 482,
+					"width": 638,
+					"height": 240,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_inv_rows",
+					"currentItemSource": "Form.lb_inv_item",
+					"columns": [
+						{
+							"name": "lb_inv_c0",
+							"dataSource": "This.reference",
+							"width": 118,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_inv_h0",
+								"text": "Reference",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_inv_c1",
+							"dataSource": "This.firm",
+							"width": 180,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_inv_h1",
+								"text": "Contractor",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_inv_c2",
+							"dataSource": "This.order",
+							"width": 104,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_inv_h2",
+								"text": "Order",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_inv_c3",
+							"dataSource": "This.amount",
+							"width": 78,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_inv_h3",
+								"text": "Amount",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_inv_c4",
+							"dataSource": "This.received",
+							"width": 74,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_inv_h4",
+								"text": "Received",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_inv_c5",
+							"dataSource": "This.status",
+							"width": 64,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_inv_h5",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnInvNew": {
+					"type": "button",
+					"left": 696,
+					"top": 730,
+					"width": 130,
+					"height": 26,
+					"text": "Record invoice…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnInvOK": {
+					"type": "button",
+					"left": 1160,
+					"top": 730,
+					"width": 84,
+					"height": 26,
+					"text": "Approve",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnInvNo": {
+					"type": "button",
+					"left": 1248,
+					"top": 730,
+					"width": 84,
+					"height": 26,
+					"text": "Dispute",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_perf": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 900,
+					"height": 380,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_perfT": {
+					"type": "input",
+					"left": 34,
+					"top": 119,
+					"width": 860,
+					"height": 18,
+					"dataSource": "Form.perfTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"perfPic": {
+					"type": "input",
+					"left": 25,
+					"top": 142,
+					"width": 890,
+					"height": 344,
+					"dataSource": "Form.perfPic",
+					"dataSourceTypeHint": "picture",
+					"pictureFormat": "truncatedTopLeft",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"events": [
+						"onClick",
+						"onDoubleClick"
+					],
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "hidden"
+				},
+				"card_verdict": {
+					"type": "rectangle",
+					"left": 930,
+					"top": 112,
+					"width": 410,
+					"height": 380,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_verdict": {
+					"type": "input",
+					"left": 946,
+					"top": 122,
+					"width": 380,
+					"height": 26,
+					"dataSource": "Form.verdict.head",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 18,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"m_verdictSub": {
+					"type": "input",
+					"left": 946,
+					"top": 150,
+					"width": 380,
+					"height": 34,
+					"dataSource": "Form.verdict.sub",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"t_verdictTxt": {
+					"type": "input",
+					"left": 946,
+					"top": 190,
+					"width": 380,
+					"height": 250,
+					"dataSource": "Form.verdict.text",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"btnVerify": {
+					"type": "button",
+					"left": 946,
+					"top": 456,
+					"width": 190,
+					"height": 26,
+					"text": "Verification report PDF",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_done": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 502,
+					"width": 1320,
+					"height": 266,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_doneT": {
+					"type": "text",
+					"left": 34,
+					"top": 509,
+					"width": 500,
+					"height": 18,
+					"text": "Renovated buildings, projection against meters",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_done": {
+					"type": "listbox",
+					"left": 26,
+					"top": 532,
+					"width": 1308,
+					"height": 230,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_done_rows",
+					"currentItemSource": "Form.lb_done_item",
+					"columns": [
+						{
+							"name": "lb_done_c0",
+							"dataSource": "This.name",
+							"width": 230,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h0",
+								"text": "Building",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_done_c1",
+							"dataSource": "This.scenario",
+							"width": 220,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h1",
+								"text": "Scenario",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_done_c2",
+							"dataSource": "This.completed",
+							"width": 110,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h2",
+								"text": "Completed",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_done_c3",
+							"dataSource": "This.bands",
+							"width": 80,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h3",
+								"text": "Bands",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_done_c4",
+							"dataSource": "This.months",
+							"width": 70,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h4",
+								"text": "Months",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_done_c5",
+							"dataSource": "This.expected",
+							"width": 130,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h5",
+								"text": "Projected",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_done_c6",
+							"dataSource": "This.actual",
+							"width": 130,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h6",
+								"text": "Metered",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_done_c7",
+							"dataSource": "This.gap",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h7",
+								"text": "Gap",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_done_c8",
+							"dataSource": "This.verdict",
+							"width": 220,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_done_h8",
+								"text": "Verdict",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_firms": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 660,
+					"height": 330,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_firmT": {
+					"type": "text",
+					"left": 34,
+					"top": 119,
+					"width": 300,
+					"height": 18,
+					"text": "Contractors",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"btnFirmNew": {
+					"type": "button",
+					"left": 26,
+					"top": 407,
+					"width": 150,
+					"height": 26,
+					"text": "New contractor…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnFirmEdit": {
+					"type": "button",
+					"left": 180,
+					"top": 407,
+					"width": 150,
+					"height": 26,
+					"text": "Edit contractor…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnClientNew": {
+					"type": "button",
+					"left": 524,
+					"top": 407,
+					"width": 150,
+					"height": 26,
+					"text": "New client…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"lb_firms": {
+					"type": "listbox",
+					"left": 26,
+					"top": 142,
+					"width": 648,
+					"height": 258,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_firms_rows",
+					"currentItemSource": "Form.lb_firms_item",
+					"columns": [
+						{
+							"name": "lb_firms_c0",
+							"dataSource": "This.name",
+							"width": 196,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_firms_h0",
+								"text": "Firm",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_firms_c1",
+							"dataSource": "This.trade",
+							"width": 114,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_firms_h1",
+								"text": "Trade",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_firms_c2",
+							"dataSource": "This.rating",
+							"width": 50,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_firms_h2",
+								"text": "Rating",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_firms_c3",
+							"dataSource": "This.insured",
+							"width": 96,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_firms_h3",
+								"text": "Insured until",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_firms_c4",
+							"dataSource": "This.crews",
+							"width": 50,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_firms_h4",
+								"text": "Crews",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_firms_c5",
+							"dataSource": "This.live",
+							"width": 124,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_firms_h5",
+								"text": "Live orders",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"card_stock": {
+					"type": "rectangle",
+					"left": 690,
+					"top": 112,
+					"width": 650,
+					"height": 330,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_stockT": {
+					"type": "text",
+					"left": 704,
+					"top": 119,
+					"width": 300,
+					"height": 18,
+					"text": "Material stock",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_stock": {
+					"type": "listbox",
+					"left": 696,
+					"top": 142,
+					"width": 638,
+					"height": 258,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_stock_rows",
+					"currentItemSource": "Form.lb_stock_item",
+					"columns": [
+						{
+							"name": "lb_stock_c0",
+							"dataSource": "This.name",
+							"width": 212,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_stock_h0",
+								"text": "Material",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_stock_c1",
+							"dataSource": "This.unit",
+							"width": 38,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_stock_h1",
+								"text": "Unit",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_stock_c2",
+							"dataSource": "This.stock",
+							"width": 66,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_stock_h2",
+								"text": "In stock",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_stock_c3",
+							"dataSource": "This.reserved",
+							"width": 66,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_stock_h3",
+								"text": "Reserved",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_stock_c4",
+							"dataSource": "This.free",
+							"width": 66,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_stock_h4",
+								"text": "Free",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_stock_c5",
+							"dataSource": "This.short",
+							"width": 60,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_stock_h5",
+								"text": "Short",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_stock_c6",
+							"dataSource": "This.state",
+							"width": 110,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_stock_h6",
+								"text": "State",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"m_recv": {
+					"type": "text",
+					"left": 704,
+					"top": 411,
+					"width": 130,
+					"height": 18,
+					"text": "Delivered quantity",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_receive": {
+					"type": "input",
+					"left": 830,
+					"top": 408,
+					"width": 90,
+					"height": 22,
+					"dataSource": "Form.receiveQty",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"btnReceive": {
+					"type": "button",
+					"left": 928,
+					"top": 407,
+					"width": 130,
+					"height": 26,
+					"text": "Book delivery",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_lib": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 452,
+					"width": 1320,
+					"height": 316,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_libT": {
+					"type": "text",
+					"left": 34,
+					"top": 459,
+					"width": 500,
+					"height": 18,
+					"text": "Measure library and unit prices",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_lib": {
+					"type": "listbox",
+					"left": 26,
+					"top": 482,
+					"width": 1308,
+					"height": 280,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_lib_rows",
+					"currentItemSource": "Form.lb_lib_item",
+					"columns": [
+						{
+							"name": "lb_lib_c0",
+							"dataSource": "This.code",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h0",
+								"text": "Code",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_lib_c1",
+							"dataSource": "This.name",
+							"width": 200,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h1",
+								"text": "Measure",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_lib_c2",
+							"dataSource": "This.category",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h2",
+								"text": "Category",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_lib_c3",
+							"dataSource": "This.unit",
+							"width": 50,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h3",
+								"text": "Unit",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_lib_c4",
+							"dataSource": "This.effect",
+							"width": 220,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h4",
+								"text": "Effect",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_lib_c5",
+							"dataSource": "This.life",
+							"width": 60,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h5",
+								"text": "Life",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_lib_c6",
+							"dataSource": "This.price",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h6",
+								"text": "Price",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "lb_lib_c7",
+							"dataSource": "This.since",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h7",
+								"text": "Price since",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_lib_c8",
+							"dataSource": "This.description",
+							"width": 370,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_lib_h8",
+								"text": "Description",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_docs": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 1320,
+					"height": 656,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_docT": {
+					"type": "text",
+					"left": 34,
+					"top": 121,
+					"width": 700,
+					"height": 18,
+					"text": "Issued documents. Each keeps its content, so a reprint is identical.",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_docs": {
+					"type": "listbox",
+					"left": 26,
+					"top": 146,
+					"width": 1308,
+					"height": 584,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_docs_rows",
+					"currentItemSource": "Form.lb_docs_item",
+					"columns": [
+						{
+							"name": "lb_docs_c0",
+							"dataSource": "This.number",
+							"width": 130,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_docs_h0",
+								"text": "Number",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_docs_c1",
+							"dataSource": "This.kind",
+							"width": 150,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_docs_h1",
+								"text": "Kind",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_docs_c2",
+							"dataSource": "This.title",
+							"width": 380,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_docs_h2",
+								"text": "Title",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_docs_c3",
+							"dataSource": "This.site",
+							"width": 250,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_docs_h3",
+								"text": "Building",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_docs_c4",
+							"dataSource": "This.version",
+							"width": 70,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_docs_h4",
+								"text": "Version",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_docs_c5",
+							"dataSource": "This.issued",
+							"width": 300,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_docs_h5",
+								"text": "Issued",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"btnReprint": {
+					"type": "button",
+					"left": 26,
+					"top": 735,
+					"width": 140,
+					"height": 26,
+					"text": "Save PDF again",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnFolder": {
+					"type": "button",
+					"left": 170,
+					"top": 735,
+					"width": 160,
+					"height": 26,
+					"text": "Show PDF folder",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_crit": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 1320,
+					"height": 82,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"in_q": {
+					"type": "input",
+					"left": 34,
+					"top": 122,
+					"width": 380,
+					"height": 22,
+					"dataSource": "Form.q.text",
+					"dataSourceTypeHint": "text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"placeholder": "Name, number, address, firm, measure…"
+				},
+				"dd_qType": {
+					"type": "dropdown",
+					"left": 424,
+					"top": 121,
+					"width": 150,
+					"height": 24,
+					"dataSource": "Form.dd_qType",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"dd_qStatus": {
+					"type": "dropdown",
+					"left": 582,
+					"top": 121,
+					"width": 150,
+					"height": 24,
+					"dataSource": "Form.dd_qStatus",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnSearch": {
+					"type": "button",
+					"left": 1226,
+					"top": 120,
+					"width": 100,
+					"height": 26,
+					"text": "Search",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"defaultButton": true
+				},
+				"btnClear": {
+					"type": "button",
+					"left": 1120,
+					"top": 120,
+					"width": 100,
+					"height": 26,
+					"text": "Clear",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"m_qFrom": {
+					"type": "text",
+					"left": 34,
+					"top": 164,
+					"width": 40,
+					"height": 16,
+					"text": "From",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_from": {
+					"type": "input",
+					"left": 74,
+					"top": 160,
+					"width": 100,
+					"height": 22,
+					"dataSource": "Form.q.from",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"m_qTo": {
+					"type": "text",
+					"left": 184,
+					"top": 164,
+					"width": 24,
+					"height": 16,
+					"text": "to",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_to": {
+					"type": "input",
+					"left": 206,
+					"top": 160,
+					"width": 100,
+					"height": 22,
+					"dataSource": "Form.q.to",
+					"dataSourceTypeHint": "date",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					],
+					"dateFormat": "iso8601 blankIfNull"
+				},
+				"m_qMin": {
+					"type": "text",
+					"left": 324,
+					"top": 164,
+					"width": 90,
+					"height": 16,
+					"text": "Amount from €",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_min": {
+					"type": "input",
+					"left": 412,
+					"top": 160,
+					"width": 80,
+					"height": 22,
+					"dataSource": "Form.q.min",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"m_qMax": {
+					"type": "text",
+					"left": 502,
+					"top": 164,
+					"width": 24,
+					"height": 16,
+					"text": "to",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"textAlign": "left"
+				},
+				"in_max": {
+					"type": "input",
+					"left": 526,
+					"top": 160,
+					"width": 80,
+					"height": 22,
+					"dataSource": "Form.q.max",
+					"dataSourceTypeHint": "number",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no",
+					"events": [
+						"onDataChange"
+					]
+				},
+				"dd_saved": {
+					"type": "dropdown",
+					"left": 760,
+					"top": 159,
+					"width": 170,
+					"height": 24,
+					"dataSource": "Form.dd_saved",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"dd_recent": {
+					"type": "dropdown",
+					"left": 938,
+					"top": 159,
+					"width": 170,
+					"height": 24,
+					"dataSource": "Form.dd_recent",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnSave": {
+					"type": "button",
+					"left": 1120,
+					"top": 158,
+					"width": 100,
+					"height": 26,
+					"text": "Save search",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"btnCSV": {
+					"type": "button",
+					"left": 1226,
+					"top": 158,
+					"width": 100,
+					"height": 26,
+					"text": "Export CSV",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_facets": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 204,
+					"width": 230,
+					"height": 564,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_facT": {
+					"type": "text",
+					"left": 34,
+					"top": 212,
+					"width": 200,
+					"height": 18,
+					"text": "Found in",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_facets": {
+					"type": "listbox",
+					"left": 26,
+					"top": 234,
+					"width": 218,
+					"height": 528,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_facets_rows",
+					"currentItemSource": "Form.lb_facets_item",
+					"columns": [
+						{
+							"name": "lb_facets_c0",
+							"dataSource": "This.type",
+							"width": 140,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_facets_h0",
+								"text": "Type",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_facets_c1",
+							"dataSource": "This.count",
+							"width": 60,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_facets_h1",
+								"text": "Count",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"card_results": {
+					"type": "rectangle",
+					"left": 260,
+					"top": 204,
+					"width": 1080,
+					"height": 564,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_resT": {
+					"type": "input",
+					"left": 274,
+					"top": 212,
+					"width": 800,
+					"height": 18,
+					"dataSource": "Form.resultTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"lb_results": {
+					"type": "listbox",
+					"left": 266,
+					"top": 234,
+					"width": 1068,
+					"height": 528,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_results_rows",
+					"currentItemSource": "Form.lb_results_item",
+					"columns": [
+						{
+							"name": "lb_results_c0",
+							"dataSource": "This.type",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_results_h0",
+								"text": "Type",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_results_c1",
+							"dataSource": "This.ref",
+							"width": 120,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_results_h1",
+								"text": "Reference",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_results_c2",
+							"dataSource": "This.title",
+							"width": 300,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_results_h2",
+								"text": "Title",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_results_c3",
+							"dataSource": "This.detail",
+							"width": 260,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_results_h3",
+								"text": "Detail",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_results_c4",
+							"dataSource": "This.status",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_results_h4",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_results_c5",
+							"dataSource": "This.date",
+							"width": 88,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_results_h5",
+								"text": "Date",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_results_c6",
+							"dataSource": "This.amount",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_results_h6",
+								"text": "Amount",
+								"horizontalPadding": 5,
+								"textAlign": "right"
+							},
+							"textAlign": "right"
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				}
+			}
+		},
+		{
+			"objects": {
+				"card_look": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 112,
+					"width": 430,
+					"height": 330,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_lookT": {
+					"type": "text",
+					"left": 34,
+					"top": 121,
+					"width": 300,
+					"height": 18,
+					"text": "Appearance and start",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"m_theme": {
+					"type": "text",
+					"left": 34,
+					"top": 156,
+					"width": 130,
+					"height": 18,
+					"text": "Theme",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left"
+				},
+				"dd_theme": {
+					"type": "dropdown",
+					"left": 170,
+					"top": 152,
+					"width": 250,
+					"height": 24,
+					"dataSource": "Form.dd_theme",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"m_appearance": {
+					"type": "text",
+					"left": 34,
+					"top": 190,
+					"width": 130,
+					"height": 18,
+					"text": "Light or dark",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left"
+				},
+				"dd_appearance": {
+					"type": "dropdown",
+					"left": 170,
+					"top": 186,
+					"width": 250,
+					"height": 24,
+					"dataSource": "Form.dd_appearance",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"m_accent": {
+					"type": "text",
+					"left": 34,
+					"top": 224,
+					"width": 130,
+					"height": 18,
+					"text": "Accent colour",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left"
+				},
+				"dd_accent": {
+					"type": "dropdown",
+					"left": 170,
+					"top": 220,
+					"width": 250,
+					"height": 24,
+					"dataSource": "Form.dd_accent",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"m_density": {
+					"type": "text",
+					"left": 34,
+					"top": 258,
+					"width": 130,
+					"height": 18,
+					"text": "Row height",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left"
+				},
+				"dd_density": {
+					"type": "dropdown",
+					"left": 170,
+					"top": 254,
+					"width": 250,
+					"height": 24,
+					"dataSource": "Form.dd_density",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"m_landing": {
+					"type": "text",
+					"left": 34,
+					"top": 292,
+					"width": 130,
+					"height": 18,
+					"text": "Open on",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left"
+				},
+				"dd_landing": {
+					"type": "dropdown",
+					"left": 170,
+					"top": 288,
+					"width": 250,
+					"height": 24,
+					"dataSource": "Form.dd_landing",
+					"dataSourceTypeHint": "object",
+					"events": [
+						"onDataChange"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"chkLabels": {
+					"type": "checkbox",
+					"left": 170,
+					"top": 324,
+					"width": 260,
+					"height": 22,
+					"text": "Show names on the street",
+					"dataSource": "Form.showLabels",
+					"dataSourceTypeHint": "boolean",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next"
+				},
+				"m_prefPath": {
+					"type": "input",
+					"left": 34,
+					"top": 356,
+					"width": 400,
+					"height": 78,
+					"dataSource": "Form.prefPath",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"card_data": {
+					"type": "rectangle",
+					"left": 20,
+					"top": 452,
+					"width": 430,
+					"height": 316,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_dataT": {
+					"type": "text",
+					"left": 34,
+					"top": 461,
+					"width": 300,
+					"height": 18,
+					"text": "Data file",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"m_dataTxt": {
+					"type": "input",
+					"left": 34,
+					"top": 486,
+					"width": 400,
+					"height": 170,
+					"dataSource": "Form.dataText",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"textAlign": "left",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"scrollbarVertical": "automatic"
+				},
+				"chkClock": {
+					"type": "checkbox",
+					"left": 34,
+					"top": 666,
+					"width": 390,
+					"height": 22,
+					"text": "Work with the computer's date instead of the demonstration date",
+					"dataSource": "Form.systemClock",
+					"dataSourceTypeHint": "boolean",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next"
+				},
+				"btnReset": {
+					"type": "button",
+					"left": 34,
+					"top": 730,
+					"width": 210,
+					"height": 26,
+					"text": "Reset demonstration data…",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"card_api": {
+					"type": "rectangle",
+					"left": 460,
+					"top": 112,
+					"width": 880,
+					"height": 330,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_apiT": {
+					"type": "text",
+					"left": 474,
+					"top": 121,
+					"width": 500,
+					"height": 18,
+					"text": "External requests",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_api": {
+					"type": "listbox",
+					"left": 466,
+					"top": 146,
+					"width": 868,
+					"height": 290,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_api_rows",
+					"currentItemSource": "Form.lb_api_item",
+					"columns": [
+						{
+							"name": "lb_api_c0",
+							"dataSource": "This.when",
+							"width": 140,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_api_h0",
+								"text": "When (UTC)",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_api_c1",
+							"dataSource": "This.service",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_api_h1",
+								"text": "Service",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_api_c2",
+							"dataSource": "This.status",
+							"width": 60,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_api_h2",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_api_c3",
+							"dataSource": "This.url",
+							"width": 370,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_api_h3",
+								"text": "Address",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_api_c4",
+							"dataSource": "This.detail",
+							"width": 184,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_api_h4",
+								"text": "Problem",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				},
+				"card_audit": {
+					"type": "rectangle",
+					"left": 460,
+					"top": 452,
+					"width": 880,
+					"height": 316,
+					"borderRadius": 6,
+					"stroke": "#CCCCCC",
+					"fill": "#FFFFFF"
+				},
+				"t_audT": {
+					"type": "text",
+					"left": 474,
+					"top": 461,
+					"width": 500,
+					"height": 18,
+					"text": "Latest changes",
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"lb_audit": {
+					"type": "listbox",
+					"left": 466,
+					"top": 486,
+					"width": 868,
+					"height": 276,
+					"listboxType": "collection",
+					"dataSource": "Form.lb_audit_rows",
+					"currentItemSource": "Form.lb_audit_item",
+					"columns": [
+						{
+							"name": "lb_audit_c0",
+							"dataSource": "This.when",
+							"width": 140,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_audit_h0",
+								"text": "When",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_audit_c1",
+							"dataSource": "This.entity",
+							"width": 110,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_audit_h1",
+								"text": "Record",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_audit_c2",
+							"dataSource": "This.from",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_audit_h2",
+								"text": "From",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_audit_c3",
+							"dataSource": "This.to",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_audit_h3",
+								"text": "To",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "lb_audit_c4",
+							"dataSource": "This.detail",
+							"width": 414,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "lb_audit_h4",
+								"text": "Detail",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "22px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "transparent",
+					"verticalLineStroke": "transparent",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick",
+						"onDataChange"
+					]
+				}
+			}
+		}
+	]
+}
